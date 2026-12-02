@@ -1,8 +1,23 @@
-# Audio
-persist.vendor.audio.speaker.stereo=true
+vendor.audio.hac_on=false
+vendor.audio.min.dr0=5.0
+vendor.audio.max.dr0=7.5
+vendor.audio.min.dr1=5.0
+vendor.audio.max.dr1=8.0
+vendor.audio.min.temp=20.0
+vendor.audio.max.temp=60.0
 
-# Camera
-persist.vendor.camera.physical.num=4
+persist.vendor.camera.physical.num=3
 
-# NFC
-ro.vendor.hw.nfc=st
+vendor.display.override_doze_mode=1
+
+ro.vendor.hw.fps=true
+
+vendor.gatekeeper.disable_spu=true
+
+persist.vendor.nfc.st.multisim_fw_config=true
+
+persist.vendor.sensors.enable.mag_filter=true
+persist.vendor.sensors.mot_tap=true
+ro.vendor.sensors.glance_approach=false
+ro.vendor.sensors.mot_ltv=true
+ro.vendor.sensors.prox_for_call=false

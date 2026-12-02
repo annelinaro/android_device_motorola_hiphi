@@ -1,10 +1,7 @@
-# Google
-ro.opa.device_model_id=motorola-tundra
-ro.com.google.ime.kb_pad_port_l=11
-ro.com.google.ime.kb_pad_port_r=11
+ro.vendor.product.display=motorola edge 30 pro
 
-# Radio
-ro.vendor.radio.imei.sv=25
+ro.opa.device_model_id=motorola-hiphi
 
-# SKU specific properties
+ro.vendor.radio.imei.sv=58
+
 import /product/etc/hardware.sku.${ro.boot.hardware.sku}.prop
