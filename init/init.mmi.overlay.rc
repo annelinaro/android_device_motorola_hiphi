@@ -1,71 +1,127 @@
+import /vendor/etc/init/hw/init.vendor.st21nfc.rc
+
 on early-init
-   insmod /vendor/lib/modules/bm_adsp_ulog.ko
-   insmod /vendor/lib/modules/mmi_charger.ko
-   insmod /vendor/lib/modules/qti_glink_charger.ko
-   insmod /vendor/lib/modules/aw882xx_k504.ko
-   insmod /vendor/lib/modules/mmi_sys_temp.ko
-   insmod /vendor/lib/modules/wl2864c.ko
-   insmod /vendor/lib/modules/goodix_brl_mmi.ko
-   insmod /vendor/lib/modules/camera.ko
-   insmod /vendor/lib/modules/cci_intf.ko
-    insmod /vendor/lib/modules/leds_aw99703.ko
-    insmod /vendor/lib/modules/leds_lm3697.ko
-   insmod /vendor/lib/modules/qpnp_adaptive_charge.ko
+   write /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor walt
+   write /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor walt
+   write /sys/devices/system/cpu/cpu7/cpufreq/scaling_governor walt
+   exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules zram
 
 on fs
-    # egis fod ko
-    insmod /vendor/lib/modules/rbs_fod_mmi.ko
+   insmod /vendor/lib/modules/msm_drm.ko
+   insmod /vendor/lib/modules/mmi_annotate.ko
+   insmod /vendor/lib/modules/mmi_info.ko
+   insmod /vendor/lib/modules/mmi_relay.ko
+   insmod /vendor/lib/modules/sensors_class.ko
+   insmod /vendor/lib/modules/touchscreen_mmi.ko
+   insmod /vendor/lib/modules/stmicro_mmi.ko
+   insmod /vendor/lib/modules/goodix_brl_mmi.ko
+   insmod /vendor/lib/modules/sx937x_sar.ko
+   insmod /vendor/lib/modules/qti_glink_charger.ko
+   insmod /vendor/lib/modules/qpnp_adaptive_charge.ko
+   mount_all /vendor/etc/fstab.qcom.zram --early
 
-on post-fs
-    # Sensors
-    chown system system /sys/devices/platform/soc/998000.spi/spi_master/spi0/spi0.0/touchscreen/primary/double_tap_enabled
-    chown system system /sys/devices/platform/soc/998000.spi/spi_master/spi0/spi0.0/touchscreen/primary/double_tap_pressed
-    chown system system /sys/devices/platform/soc/998000.spi/spi_master/spi0/spi0.0/touchscreen/primary/udfps_enabled
-    chown system system /sys/devices/platform/soc/998000.spi/spi_master/spi0/spi0.0/touchscreen/primary/udfps_pressed
-    chown system system /sys/devices/platform/soc/soc:qcom,dsi-display-primary/fod_hbm
+on late-init
+    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules moto_mm moto_swap
+
+on early-boot
+    chmod 0660 /dev/i2c-0
+    chmod 0660 /dev/i2c-1
+    chmod 0660 /dev/i2c-2
+    chmod 0660 /dev/i2c-3
+    chmod 0660 /dev/i2c-4
+    chown system system /dev/i2c-0
+    chown system system /dev/i2c-1
+    chown system system /dev/i2c-2
+    chown system system /dev/i2c-3
+    chown system system /dev/i2c-4
+    chown system system /sys/devices/platform/soc/1d84000.ufshc/ufshid/trigger
+
+    chown system system /dev/goodix_fp
+    chmod 0664 /dev/goodix_fp
+
+    chmod 0444 /dev/tp_tools
+
+    chmod 0664 /sys/class/power_supply/battery/device/force_charging_enable
+    chown vendor_tcmd system /sys/class/power_supply/battery/device/force_charging_enable
 
 on post-fs-data
-    mkdir /mnt/vendor/persist/tof 0755 vendor_tcmd camera
-    chown vendor_tcmd camera /mnt/vendor/persist/tof/refspad_cal
-    chown vendor_tcmd camera /mnt/vendor/persist/tof/xtalk_g1_cal
-    chown vendor_tcmd camera /mnt/vendor/persist/tof/xtalk_shape_cal
-    chown vendor_tcmd camera /mnt/vendor/persist/tof/xtalk_production_cal
-    chown vendor_tcmd camera /mnt/vendor/persist/tof/offset_cal
-    chmod 0640 /mnt/vendor/persist/tof/refspad_cal
-    chmod 0640 /mnt/vendor/persist/tof/xtalk_g1_cal
-    chmod 0640 /mnt/vendor/persist/tof/xtalk_shape_cal
-    chmod 0640 /mnt/vendor/persist/tof/xtalk_production_cal
-    chmod 0640 /mnt/vendor/persist/tof/offset_cal
-    # Param updater data for various modules
     mkdir /data/vendor/param 0775 system system
-    # Add for Egis Fod fingerprint
     mkdir /data/vendor/egis 0770 system system
     mkdir /mnt/vendor/persist/egis 0770 system system
     mkdir /data/vendor/tzstorage/egis 0770 system system
     mkdir /data/vendor/egis/cqa  0770 system system
 
-    # Add for fod fps calibration
-    chown system system /sys/class/backlight/panel0-backlight/brightness
-    exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules wlan
+    chmod 664 /sys/class/backlight/panel1-backlight/brightness
 
 on early-boot
-    # Add for egis fingerprint
     chown system system /dev/esfp0
     chmod 0664 /dev/esfp0
 
 on boot
-    # Touch game mode control
+    chmod 0660 /dev/cci_intf
+    chown system camera /dev/cci_intf
+
+    mkdir /mnt/vendor/persist/touch
+    chown vendor_tcmd system /mnt/vendor/persist/touch
+    chmod 0775 /mnt/vendor/persist/touch
+
+    write /data/vendor/radio/bluetooth_sar disable
+    chmod 0644 /data/vendor/radio/bluetooth_sar
+    chown radio /data/vendor/radio/bluetooth_sar
+
+    start vendor.touchRec
+    mkdir /mnt/vendor/persist/touch
+    chown vendor_tcmd system /mnt/vendor/persist/touch
+    chmod 0775 /mnt/vendor/persist/touch
     chown system system /sys/class/touchscreen/primary/rotate
     chmod 0660 /sys/class/touchscreen/primary/rotate
     chown system system /sys/class/touchscreen/primary/interpolation
     chmod 0660 /sys/class/touchscreen/primary/interpolation
     chown system system /sys/class/touchscreen/primary/edge
     chmod 0660 /sys/class/touchscreen/primary/edge
-    chown system system /sys/class/touchscreen/primary/first_filter
-    chmod 0660 /sys/class/touchscreen/primary/first_filter
-    # Set adaptive charging perms for HAL
+    chmod 0444 /dev/goodix_penraw
+    chown system system /sys/class/touchscreen/primary/gesture
+    chmod 0660 /sys/class/touchscreen/primary/gesture
+
+    write /dev/cpuset/boost-app/cpus 4-6
+    setprop debug.sf.boost_sf_on_touch true
+
     chown system system /sys/module/qpnp_adaptive_charge/parameters/upper_limit
     chown system system /sys/module/qpnp_adaptive_charge/parameters/lower_limit
+
+    chown system system /sys/class/power_supply/wireless/device/tx_mode
+    chown system system /sys/class/power_supply/wireless/device/wls_input_current_limit
+    chown vendor_tcmd system /sys/class/power_supply/wireless/device/tx_mode_vout
+    chmod 0660 /sys/class/power_supply/wireless/device/tx_mode
+    chmod 0660 /sys/class/power_supply/wireless/device/wls_input_current_limit
+
+    chmod 0664 /dev/gtp_tools
+
+    chmod 0660 /sys/class/qcom-haptics/enable_play
+    chown vendor_tcmd system /sys/class/qcom-haptics/enable_play
+    write /sys/class/qcom-battery/wireless_fw_update_time_ms 5000
+    write /sys/class/qcom-battery/wireless_fw_update 1
+
+    chown vendor_tcmd system /sys/class/power_supply/charger/device/chg_en
+    chown vendor_tcmd system /sys/class/power_supply/charger/device/charger_suspend
+    chown vendor_tcmd system /sys/class/power_supply/charger/device/high_load_en
+    chown vendor_tcmd system /sys/class/power_supply/charger/device/low_load_en
+    chown vendor_tcmd system /sys/class/power_supply/charger/input_current_limit
+    chown vendor_tcmd system /sys/class/power_supply/charger/constant_charge_current
+
+    chown system system /sys/class/power_supply/wireless/device/wlc_light_ctl
+    chown system system /sys/class/power_supply/wireless/device/wlc_fan_speed
+    chown system system /sys/class/power_supply/wireless/device/wlc_st_changed
+    chown system system /sys/class/power_supply/wireless/device/wlc_tx_power
+    chown system system /sys/class/power_supply/wireless/device/wlc_tx_type
+    chmod 0660 /sys/class/power_supply/wireless/device/wlc_light_ctl
+    chmod 0660 /sys/class/power_supply/wireless/device/wlc_fan_speed
+
+   chown cameraserver cameraserver /sys/devices/platform/soc/soc:mot,cam-actuator/onekey_actuator
+   chmod 0660 /sys/devices/platform/soc/soc:mot,cam-actuator/onekey_actuator
+
+    chmod 0644 /data/vendor/radio/hac_on
+    chown radio /data/vendor/radio/hac_on
 
 service capsense_reset /system/vendor/bin/capsense_reset
    class core
@@ -75,21 +131,85 @@ service capsense_reset /system/vendor/bin/capsense_reset
 
 on property:sys.boot_completed=1
     start capsense_reset
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/tcmd
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_pmic_icl
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_usb_suspend
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_en
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_curr_max
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_volt_max
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/addr
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/data
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/tcmd
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_pmic_icl
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_usb_suspend
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_en
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_curr_max
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_volt_max
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/addr
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/data
 
-# High touch polling rate (Settings > System > Gestures > Touchscreen, MotoActions)
-on property:persist.sys.touch.high_polling=1
-    write /sys/class/touchscreen/primary/interpolation 1
+    chown system system /sys/module/qpnp_adaptive_charge/parameters/upper_limit
+    chown system system /sys/module/qpnp_adaptive_charge/parameters/lower_limit
 
-on property:persist.sys.touch.high_polling=0
-    write /sys/class/touchscreen/primary/interpolation 0
+    chown system system /sys/class/power_supply/wireless/device/tx_mode
+    chown system system /sys/class/power_supply/wireless/device/wls_input_current_limit
+    chown system system /sys/class/power_supply/wireless/device/folio_mode
+    chown system system /sys/class/power_supply/wireless/device/pen_soc
+    chmod 0660 /sys/class/power_supply/wireless/device/tx_mode
+    chmod 0660 /sys/class/power_supply/wireless/device/wls_input_current_limit
+    chmod 0660 /sys/class/power_supply/wireless/device/folio_mode
+    chmod 0660 /sys/class/power_supply/wireless/device/pen_soc
+    write /sys/class/qcom-battery/wireless_fw_update_time_ms 7000
+    write /sys/class/qcom-battery/wireless_fw_update 1
 
-# Limit charging to 80% (Settings > System > Gestures > Battery, MotoActions).
-# Motorola adaptive charge driver: suspends charging at upper_limit, resumes at lower_limit.
-# Order matters (driver validation): on = upper then lower, off = lower then upper.
-on property:persist.sys.charge_limit=1
-    write /sys/module/qpnp_adaptive_charge/parameters/upper_limit 80
-    write /sys/module/qpnp_adaptive_charge/parameters/lower_limit 75
+on property:vendor.wifi.tethering=false
+    write /sys/module/qca6490/parameters/sar_mhs disabled
 
-on property:persist.sys.charge_limit=0
-    write /sys/module/qpnp_adaptive_charge/parameters/lower_limit -1
-    write /sys/module/qpnp_adaptive_charge/parameters/upper_limit -1
+on property:vendor.wifi.tethering=true
+    write /sys/module/qca6490/parameters/sar_mhs enabled
+
+on property:vendor.wifi.station=true
+    write /sys/module/qca6490/parameters/sar_sta enabled
+
+on property:vendor.wifi.station=false
+    write /sys/module/qca6490/parameters/sar_sta disabled
+
+on property:dev.bootcomplete=1
+    stop llkd-${ro.debuggable:-0}
+
+on property:vendor.post_boot.parsed=1
+    write /sys/devices/system/cpu/cpu4/core_ctl/enable 0
+    write /sys/devices/system/cpu/cpu7/core_ctl/enable 0
+
+on property:vendor.audio.hac_on=true
+    write /data/vendor/radio/hac_on enabled
+
+on property:vendor.audio.hac_on=false
+    write /data/vendor/radio/hac_on disabled
+
+on init && property:ro.boot.cid=0x0000
+    write /sys/module/sgm4154x_charger_lite/parameters/paired_vbat_panic_enabled 1
+
+on init && property:ro.boot.chg_panic_enabled=false
+    write /sys/module/sgm4154x_charger_lite/parameters/paired_vbat_panic_enabled 0
+
+on init && property:ro.boot.chg_panic_enabled=true
+    write /sys/module/sgm4154x_charger_lite/parameters/paired_vbat_panic_enabled 1
+
+on property:vendor.bluetooth.sar_state=connect
+    write /data/vendor/radio/bluetooth_sar connect
+
+on property:vendor.bluetooth.sar_state=disconnect
+    write /data/vendor/radio/bluetooth_sar disconnect
+
+on property:sys.usb.accessory_current_limit=1
+    write /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_pmic_icl 1000
+
+on property:sys.usb.accessory_current_limit=0
+    write /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_pmic_icl 0
+
+service vendor.hal-fps-sh /vendor/bin/init.oem.fingerprint2.sh
+    class late_start
+    user root
+    group system
+    oneshot
