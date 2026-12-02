@@ -1,38 +1,18 @@
-//
-// SPDX-FileCopyrightText: 2023 ArrowOS
-// SPDX-License-Identifier: Apache-2.0
-//
-
 cc_binary {
-    name: "android.hardware.biometrics.fingerprint@2.3-service.tundra",
+    name: "android.hardware.biometrics.fingerprint@2.1-service.hiphi",
+    vintf_fragments: ["android.hardware.biometrics.fingerprint@2.1-service.hiphi.xml"],
+    init_rc: ["android.hardware.biometrics.fingerprint@2.1-service.hiphi.rc"],
     defaults: ["hidl_defaults"],
-    init_rc: ["android.hardware.biometrics.fingerprint@2.3-service.tundra.rc"],
-    vintf_fragments: ["android.hardware.biometrics.fingerprint@2.3-service.tundra.xml"],
     relative_install_path: "hw",
-    srcs: [
-        "service.cpp",
-        "BiometricsFingerprint.cpp",
-    ],
-    vendor: true,
+    srcs: ["service.cpp", "BiometricsFingerprint.cpp"],
     shared_libs: [
         "libbase",
+        "libhardware",
         "libhidlbase",
         "liblog",
         "libutils",
+        "libcutils",
         "android.hardware.biometrics.fingerprint@2.1",
-        "android.hardware.biometrics.fingerprint@2.2",
-        "android.hardware.biometrics.fingerprint@2.3",
-        "com.motorola.hardware.biometric.fingerprint@1.0",
     ],
-}
-
-cc_library_static {
-    name: "libudfps_extension.tundra",
-    srcs: ["UdfpsExtension.cpp"],
-    include_dirs: [
-        "frameworks/native/services/surfaceflinger/CompositionEngine/include"
-    ],
-    header_libs: [
-        "qti_kernel_headers",
-    ],
+    proprietary: true,
 }
