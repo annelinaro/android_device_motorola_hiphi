@@ -1,0 +1,23 @@
+//
+// SPDX-FileCopyrightText: 2026 PenguinOS tundra
+// SPDX-License-Identifier: Apache-2.0
+//
+// On-device metrics logger + report exporter for test builds (battery drain, heat, throttling, crashes).
+
+android_app {
+    name: "PenguinTester",
+    srcs: ["src/**/*.java"],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    required: ["privapp-permissions-penguin-tester.xml"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-penguin-tester.xml",
+    src: "privapp-permissions-penguin-tester.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
