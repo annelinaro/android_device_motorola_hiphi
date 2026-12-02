@@ -8,8 +8,6 @@ TARGET_HAS_WIDE_COLOR_DISPLAY := true
 TARGET_HAS_HDR_DISPLAY := true
 
 BOARD_KERNEL_CMDLINE += androidboot.hab.product=hiphi
-TARGET_KERNEL_CONFIG += \
-    vendor/ext_config/moto-waipio-hiphi.config
 
 BOARD_MOT_DP_GROUP_SIZE := 9659482112
 BOARD_SUPER_PARTITION_SIZE := 9663676416
