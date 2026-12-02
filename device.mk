@@ -71,17 +71,17 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
 DEVICE_MANIFEST_FILE += \
-    $(LOCAL_PATH)/vintf/manifest.xml
+    device/motorola/hiphi/vintf/manifest.xml
 ODM_MANIFEST_SKUS += dn dnp n np
 ODM_MANIFEST_DN_FILES := \
-    $(LOCAL_PATH)/vintf/manifest_dn.xml
+    device/motorola/hiphi/vintf/manifest_dn.xml
 ODM_MANIFEST_DNP_FILES := \
-    $(LOCAL_PATH)/vintf/manifest_dnp.xml
+    device/motorola/hiphi/vintf/manifest_dnp.xml
 ODM_MANIFEST_N_FILES := \
-    $(LOCAL_PATH)/vintf/manifest_n.xml \
+    device/motorola/hiphi/vintf/manifest_n.xml \
     device/motorola/sm8450-common/vintf/manifest_ss.xml
 ODM_MANIFEST_NP_FILES := \
-    $(LOCAL_PATH)/vintf/manifest_np.xml \
+    device/motorola/hiphi/vintf/manifest_np.xml \
     device/motorola/sm8450-common/vintf/manifest_ss.xml
 
 $(call inherit-product, vendor/motorola/hiphi/hiphi-vendor.mk)
