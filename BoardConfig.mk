@@ -2,8 +2,6 @@ DEVICE_PATH := device/motorola/hiphi
 
 include device/motorola/sm8450-common/BoardConfigCommon.mk
 
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(addprefix $(KERNEL_MODULES_OUT)/,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD))
-
 TARGET_BOOTLOADER_BOARD_NAME := hiphi
 
 TARGET_HAS_WIDE_COLOR_DISPLAY := true
