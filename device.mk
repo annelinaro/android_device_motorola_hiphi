@@ -84,4 +84,6 @@ ODM_MANIFEST_NP_FILES := \
     device/motorola/hiphi/vintf/manifest_np.xml \
     device/motorola/sm8450-common/vintf/manifest_ss.xml
 
+$(call inherit-product, hardware/dolby/dolby.mk)
+
 $(call inherit-product, vendor/motorola/hiphi/hiphi-vendor.mk)
