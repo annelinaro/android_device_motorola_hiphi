@@ -84,10 +84,24 @@ public class GameBarMemInfo {
         return "N/A";
     }
 
-    public static String getRamTemp() {
-        String path = "/sys/class/thermal/thermal_zone18/temp";
+    private static String readLine(String path) {
         try (BufferedReader br = new BufferedReader(new FileReader(path))) {
-            String line = br.readLine();
+            return br.readLine();
+        } catch (IOException e) {
+            return null;
+        }
+    }
+
+    public static String getRamTemp() {
+        for (int i = 0; i < 128; i++) {
+            String type = readLine("/sys/class/thermal/thermal_zone" + i + "/type");
+            if (type == null) {
+                break;
+            }
+            if (!type.trim().equals("ddr")) {
+                continue;
+            }
+            String line = readLine("/sys/class/thermal/thermal_zone" + i + "/temp");
             if (line != null && !line.isEmpty()) {
                 try {
                     int raw = Integer.parseInt(line.trim());
@@ -95,8 +109,7 @@ public class GameBarMemInfo {
                     return String.format("%.1f°C", c);
                 } catch (NumberFormatException ignored) {}
             }
-        } catch (IOException e) {
-            // ignore
+            return "N/A";
         }
         return "N/A";
     }

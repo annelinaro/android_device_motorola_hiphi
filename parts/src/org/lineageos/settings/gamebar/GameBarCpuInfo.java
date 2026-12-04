@@ -29,7 +29,6 @@ public class GameBarCpuInfo {
     private static long sPrevIdle = -1;
     private static long sPrevTotal = -1;
 
-    private static final String CPU_TEMP_PATH = "/sys/class/thermal/thermal_zone0/temp";
 
     public static String getCpuUsage() {
         String line = readLine("/proc/stat");
@@ -98,8 +97,23 @@ public class GameBarCpuInfo {
         return result;
     }
 
+    private static String findThermalZonePath(String typeName) {
+        for (int i = 0; i < 128; i++) {
+            String type = readLine("/sys/class/thermal/thermal_zone" + i + "/type");
+            if (type == null) {
+                break;
+            }
+            if (type.trim().equals(typeName)) {
+                return "/sys/class/thermal/thermal_zone" + i + "/temp";
+            }
+        }
+        return null;
+    }
+
     public static String getCpuTemp() {
-        String line = readLine(CPU_TEMP_PATH);
+        String path = findThermalZonePath("msm-therm");
+        if (path == null) return "N/A";
+        String line = readLine(path);
         if (line == null) return "N/A";
         line = line.trim();
         try {
