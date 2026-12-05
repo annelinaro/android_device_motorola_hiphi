@@ -24,6 +24,7 @@ PRODUCT_PACKAGES += \
     FrameworksResDevice \
     SettingsResDevice \
     SystemUIResDevice \
+    UpdaterResDevice \
     WifiResDevice
 
 PRODUCT_COPY_FILES += \
