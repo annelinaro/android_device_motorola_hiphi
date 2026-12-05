@@ -14,6 +14,10 @@ PRODUCT_SHIPPING_API_LEVEL := $(BOARD_SHIPPING_API_LEVEL)
 
 TARGET_DISABLES_FEATURE_ENABLER := true
 
+TARGET_EXCLUDES_APERTURE := true
+
+PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/aospa-priv/keys/releasekey
+
 $(call inherit-product, device/motorola/sm8450-common/common.mk)
 
 PRODUCT_PACKAGES += \
