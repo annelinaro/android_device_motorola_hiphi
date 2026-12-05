@@ -70,9 +70,6 @@ PRODUCT_PACKAGES += \
     hardware.sku.XT2201-6.prop
 
 PRODUCT_PACKAGES += \
-    PenguinTester
-
-PRODUCT_PACKAGES += \
     HiphiParts
 
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
