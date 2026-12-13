@@ -1,0 +1,26 @@
+{
+  "title": "What's new in PenguinOS 17.1",
+  "hello_subtitle": "Celerity for Motorola Edge 30 Pro",
+  "highlights": [
+    {
+      "title": "Separate odm partition",
+      "summary": "odm is now its own partition instead of living inside vendor, matching the stock layout"
+    },
+    {
+      "title": "December security patch",
+      "summary": "Updated to the 2026-12-05 security patch level"
+    },
+    {
+      "title": "SELinux fixes",
+      "summary": "Fixed the remaining SELinux denials from the previous release"
+    },
+    {
+      "title": "New signing keys",
+      "summary": "17.1 is signed with new keys, so coming from v29 needs a clean flash"
+    },
+    {
+      "title": "PenguinOS 17.1",
+      "summary": "First 17.1 release for hiphi, based on Celerity"
+    }
+  ]
+}
