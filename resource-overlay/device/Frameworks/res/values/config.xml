@@ -140,6 +140,8 @@
     </string-array>
 
     
+    <bool name="config_is_powerbutton_fps" translatable="false">true</bool>
+
     <array name="config_sfps_sensor_props">
         <item>@array/config_sfps_sensor_props_0</item>
     </array>
