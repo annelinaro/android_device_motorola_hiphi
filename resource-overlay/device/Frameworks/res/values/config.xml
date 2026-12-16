@@ -136,6 +136,7 @@
     
     <string-array name="config_biometric_sensors" translatable="false">
         <item>0:2:15</item>
+        <item>1:8:15</item>
 
     </string-array>
 
