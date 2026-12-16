@@ -105,7 +105,7 @@
     <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
 
     
-    <bool name="config_dozeAlwaysOnEnabled">false</bool>
+    <bool name="config_dozeAlwaysOnEnabled">true</bool>
 
     
     <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
@@ -115,6 +115,12 @@
 
     
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M -35,0 L 35,0 L 35,90 L -35,90 Z</string>
+
+    
+    <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false">M -35,0 L 35,0 L 35,90 L -35,90 Z</string>
+
+    
+    <bool name="config_fillMainBuiltInDisplayCutout">false</bool>
 
     
     <integer name="config_defaultRefreshRate">0</integer>
