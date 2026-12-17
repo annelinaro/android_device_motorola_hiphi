@@ -6,3 +6,4 @@ ro.vendor.radio.imei.sv=58
 
 import /product/etc/hardware.sku.${ro.boot.hardware.sku}.prop
 ro.mot.build.customerid=global
+ro.oplus.display.screenhole.positon=505,0:575,90
