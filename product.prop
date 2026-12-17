@@ -7,3 +7,10 @@ ro.vendor.radio.imei.sv=58
 import /product/etc/hardware.sku.${ro.boot.hardware.sku}.prop
 ro.mot.build.customerid=global
 ro.oplus.display.screenhole.positon=505,0:575,90
+ro.product.ramsize=12 GB
+ro.product.cpuinfo=Snapdragon 8 Gen 1
+ro.product.cputype=Snapdragon 8 Gen 1
+ro.product.batterycapacity=4800
+ro.product.screensize=6.67
+ro.vendor.oplus.market.name=motorola edge 30 pro
+ro.vendor.oplus.market.enname=motorola edge 30 pro
