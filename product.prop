@@ -14,3 +14,5 @@ ro.product.batterycapacity=4800
 ro.product.screensize=6.67
 ro.vendor.oplus.market.name=motorola edge 30 pro
 ro.vendor.oplus.market.enname=motorola edge 30 pro
+ro.product.oplus.cpuinfo=Snapdragon 8 Gen 1
+ro.vendor.soc.model.part_name=SM8450
