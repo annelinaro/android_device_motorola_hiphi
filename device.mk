@@ -39,7 +39,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml
 
 PRODUCT_PACKAGES += \
-    fastbootd
+    fastbootd \
+    vendor.aospa.powershare-service
 
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.1-service.hiphi
