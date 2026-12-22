@@ -19,6 +19,7 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 90
 
 TARGET_POWERSHARE_NODE := /sys/class/power_supply/wireless/device/tx_mode
+$(call soong_config_set_bool,motorola_hiphi,powershare_guard,true)
 
 BOOT_SECURITY_PATCH := 2025-02-01
 VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)

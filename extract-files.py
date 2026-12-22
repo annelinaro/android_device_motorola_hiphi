@@ -24,8 +24,10 @@ from extract_utils.utils import (
 namespace_imports = [
     'vendor/motorola/sm8475-common',
     'hardware/motorola',
-    'hardware/qcom-caf/sm8450',
-    'vendor/qcom/opensource/commonsys-intf/display',
+    'vendor/qcom/common/vendor/adreno/s',
+    'vendor/qcom/common/vendor/dsprpcd',
+    'vendor/qcom/common/vendor/media/5.10',
+    'vendor/qcom/common/vendor/qseecomd',
 ]
 
 def blob_fixup_graphic_buffer_size(
@@ -105,6 +107,6 @@ module = ExtractUtilsModule(
 
 if __name__ == '__main__':
     utils = ExtractUtils.device_with_common(
-        module, 'sm8475-common', module.vendor
+        module, 'sm8450-common', module.vendor
     )
     utils.run()
