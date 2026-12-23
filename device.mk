@@ -75,3 +75,7 @@ PRODUCT_PACKAGES += \
     TelephonyResProduct \
     WifiResCommon \
     WifiResTarget
+
+ifeq ($(TARGET_IS_VAB),true)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
+endif
