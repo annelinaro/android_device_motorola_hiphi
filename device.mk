@@ -299,3 +299,10 @@ PRODUCT_PACKAGES += \
     sensors.dynamic_sensor_hal \
     sensors.moto_ext \
     android.hardware.sensors-service.multihal
+
+PRODUCT_SOONG_NAMESPACES += \
+    $(LOCAL_PATH) \
+    hardware/google/interfaces \
+    hardware/motorola \
+    kernel/motorola/sm8475 \
+    kernel/motorola/sm8475-modules
