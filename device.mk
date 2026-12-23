@@ -351,3 +351,6 @@ PRODUCT_SOONG_NAMESPACES += vendor/qcom/opensource/usb/etc
 
 PRODUCT_PACKAGES += \
     vndservicemanager
+
+PRODUCT_PACKAGES += \
+    vendor.qti.hardware.vibrator.service
