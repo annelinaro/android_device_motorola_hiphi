@@ -348,3 +348,6 @@ PRODUCT_PACKAGES += \
     usb_compositions.conf
 
 PRODUCT_SOONG_NAMESPACES += vendor/qcom/opensource/usb/etc
+
+PRODUCT_PACKAGES += \
+    vndservicemanager
