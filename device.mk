@@ -173,3 +173,9 @@ PRODUCT_PACKAGES += \
     libgeofencing \
     libgnss \
     libloc_socket
+
+PRODUCT_PACKAGES += \
+    batching.conf \
+    gnss_antenna_info.conf \
+    gps.conf \
+    izat.conf
