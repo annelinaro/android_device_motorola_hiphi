@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    
+    <dimen name="status_bar_padding_start">8dp</dimen>
+
+    
+    <dimen name="status_bar_header_height_keyguard">24dp</dimen>
+
+    <dimen name="keyguard_indication_margin_bottom">16dp</dimen>
+
+    
+    <dimen name="physical_power_button_center_screen_location_y">920px</dimen>
+
+    
+    <item format="float" name="pixel_pitch" type="dimen">56.47</item>
+</resources>
