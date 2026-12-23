@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2020 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Xiaomi Settings -->
+    <string name="app_title">Configurações Xiaomi</string>
+    <string name="tile_add">Adicionar bloco</string>
+    <string name="tile_added">Bloco adicionado</string>
+    <string name="tile_not_added">Bloco não adicionado</string>
+    <string name="tile_already_added">Bloco já adicionado</string>
+    <string name="tile_on">Ativado</string>
+    <string name="tile_off">Desativado</string>
+
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Perfis térmicos</string>
+    <string name="thermal_summary">Ajuste os perfis térmicos por app para um desempenho ideal</string>
+    <string name="thermal_default">Sem otimização</string>
+    <string name="thermal_benchmark">Desempenho</string>
+    <string name="thermal_browser">Navegador</string>
+    <string name="thermal_camera">Câmera</string>
+    <string name="thermal_dialer">Telefone</string>
+    <string name="thermal_gaming">Jogos</string>
+    <string name="thermal_streaming">Streaming</string>
+
+    <!-- Clear Speaker -->
+   <string name="clear_speaker_title">Limpar alto-falante</string>
+   <string name="clear_speaker_summary">Reproduzir um áudio de 30 segundos para limpar o alto-falante</string>
+   <string name="clear_speaker_description">Execute este recurso uma ou duas vezes se notar que o alto-falante está levemente obstruído por poeira. Aumente o volume de mídia ao máximo.\n\nSe o alto-falante estiver muito obstruído, execute este recurso de 2 a 5 vezes enquanto balança o dispositivo com o alto-falante voltado para baixo.</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Saturação da tela</string>
+    <string name="saturation_summary">Controle o nível de saturação da tela</string>
+    <string name="saturation_footer_summary">Alterar o modo de cor nas configurações de tela substituirá o nível de saturação, exigindo que ele seja reaplicado.</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Pré-visualização</string>
+    <string name="image_preview_next_page_content_description">Próxima</string>
+    <string name="image_preview_previous_page_content_description">Anterior</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Valor: <xliff:g id="v">%s</xliff:g></string>
+    <string name="custom_seekbar_default_value">por padrão</string>
+    <string name="custom_seekbar_default_value_to_set">Valor padrão: <xliff:g id="v">%s</xliff:g>\nPressione e segure para definir</string>
+    <string name="custom_seekbar_default_value_is_set">O valor padrão está definido</string>
+
+    <!-- Auto HBM -->
+    <string name="auto_hbm_title">Modo de alto brilho automático (HBM)</string>
+    <string name="auto_hbm_main_switch_title">Usar HBM automático</string>
+    <string name="tile_auto_hbm">HBM automático</string>
+    <string name="tile_hbm_on">Ativado</string>
+    <string name="tile_hbm_off">Desativado</string>
+    <string name="tile_hbm">HBM</string>
+    <string name="tile_hbm_unavailable">HBM indisponível</string>
+    <string name="tile_auto_hbm_or_brightness_enabled">HBM automático ou brilho automático está ativado</string>
+    <string name="hbm_mode_title">Modo de alto brilho</string>
+    <string name="hbm_mode_notification">O modo de alto brilho está ativado agora. O uso prolongado pode danificar a tela.</string>
+    <string name="auto_hbm_summary">Ativar automaticamente o modo de alto brilho com base na intensidade da luz solar (lux)</string>
+    <string name="auto_hbm_threshold_title">Limite de luz</string>
+    <string name="auto_hbm_threshold_summary">Defina o limite de intensidade de luz, em lux, no qual o HBM é ativado</string>
+    <string name="auto_hbm_enable_time_title">Tempo de ativação</string>
+    <string name="auto_hbm_enable_time_summary">Duração em segundos durante a qual o limite de luz deve ser atingido continuamente para ativar o HBM</string>
+    <string name="auto_hbm_disable_time_title">Tempo de desativação</string>
+    <string name="auto_hbm_disable_time_summary">Duração em segundos durante a qual o HBM é desativado se o limite de luz ficar abaixo do nível definido</string>
+
+    <!-- GameBar Overlay -->
+    <string name="game_bar_title">GameBar</string>
+    <string name="game_bar_summary">Ativar a sobreposição do sistema (FPS, temperatura etc.)</string>
+    <string name="overlay_permission_required">É necessária a permissão de sobreposição</string>
+    <string name="overlay_permission_granted">Permissão de sobreposição concedida</string>
+    <string name="overlay_permission_denied">Permissão de sobreposição negada</string>
+    <string name="game_bar_tile_label">GameBar</string>
+    <string name="game_bar_tile_description">Alternar a sobreposição de jogo</string>
+
+    <string name="game_bar_enable_title">Ativar a sobreposição da GameBar</string>
+    <string name="game_bar_category_overlay_features">Recursos da sobreposição</string>
+    <string name="game_bar_fps_title">Sobreposição de FPS</string>
+    <string name="game_bar_fps_summary">Mostrar o FPS atual na tela</string>
+    <string name="game_bar_temp_title">Temperatura do dispositivo</string>
+    <string name="game_bar_temp_summary">Mostrar a temperatura do dispositivo (bateria)</string>
+    <string name="game_bar_cpu_usage_title">Uso da CPU</string>
+    <string name="game_bar_cpu_usage_summary">Mostrar a porcentagem atual de uso da CPU</string>
+    <string name="game_bar_cpu_clock_title">Clocks da CPU</string>
+    <string name="game_bar_cpu_clock_summary">Mostrar o clock atual de cada núcleo da CPU</string>
+    <string name="game_bar_cpu_temp_title">Temperatura da CPU</string>
+    <string name="game_bar_cpu_temp_summary">Mostrar a temperatura da CPU (thermal_zone0)</string>
+    <string name="game_bar_ram_title">Uso da RAM</string>
+    <string name="game_bar_ram_summary">Mostrar o uso atual da RAM em MB</string>
+    <string name="game_bar_ram_speed_title">Frequência da RAM</string>
+    <string name="game_bar_ram_speed_summary">Mostrar a frequência atual da RAM (barramento) em GHz</string>
+    <string name="game_bar_ram_temp_title">Temperatura da RAM</string>
+    <string name="game_bar_ram_temp_summary">Mostrar a temperatura atual da RAM</string>
+    <string name="game_bar_gpu_usage_title">Uso da GPU</string>
+    <string name="game_bar_gpu_usage_summary">Mostrar a porcentagem de uso da GPU</string>
+    <string name="game_bar_gpu_clock_title">Clock da GPU</string>
+    <string name="game_bar_gpu_clock_summary">Mostrar a frequência atual de clock da GPU</string>
+    <string name="game_bar_gpu_temp_title">Temperatura da GPU</string>
+    <string name="game_bar_gpu_temp_summary">Mostrar a temperatura atual da GPU</string>
+    <string name="game_bar_category_fps_method">Método de medição de FPS</string>
+    <string name="game_bar_fps_method_title">Método de FPS</string>
+    <string name="game_bar_fps_method_summary">Escolher entre o método da nova API (padrão) e o Sysfs legado</string>
+    <string name="game_bar_category_customization">Personalização</string>
+    <string name="game_bar_text_size_title">Tamanho do texto</string>
+    <string name="game_bar_text_size_summary">Ajustar o tamanho do texto da sobreposição</string>
+    <string name="game_bar_background_alpha_title">Transparência do fundo</string>
+    <string name="game_bar_background_alpha_summary">Ajustar a transparência do fundo</string>
+    <string name="game_bar_corner_radius_title">Raio dos cantos da sobreposição</string>
+    <string name="game_bar_corner_radius_summary">Ajustar o quão arredondados os cantos da sobreposição devem ser</string>
+    <string name="game_bar_padding_title">Preenchimento da sobreposição</string>
+    <string name="game_bar_padding_summary">Ajustar o espaço ao redor das estatísticas</string>
+    <string name="game_bar_item_spacing_title">Espaçamento dos itens</string>
+    <string name="game_bar_item_spacing_summary">Ajustar o espaçamento entre as linhas da sobreposição</string>
+    <string name="game_bar_update_interval_title">Intervalo de atualização</string>
+    <string name="game_bar_update_interval_summary">Definir com que frequência os valores da sobreposição são atualizados</string>
+    <string name="game_bar_title_color_title">Cor do título da estatística</string>
+    <string name="game_bar_title_color_summary">Cor do texto de \'FPS\', \'Temp\', \'CPU\' etc.</string>
+    <string name="game_bar_value_color_title">Cor do valor da estatística</string>
+    <string name="game_bar_value_color_summary">Cor das estatísticas numéricas (ex.: \'29\', \'32,0°C\')</string>
+    <string name="game_bar_position_title">Posição da sobreposição</string>
+    <string name="game_bar_position_summary">Selecionar a posição da sobreposição na tela</string>
+    <string name="game_bar_format_title">Formato da sobreposição</string>
+    <string name="game_bar_format_summary">Escolher entre exibição completa ou mínima</string>
+    <string name="game_bar_category_split_config">Configuração dividida</string>
+    <string name="game_bar_split_mode_title">Modo de divisão</string>
+    <string name="game_bar_split_mode_summary">Escolher o arranjo lado a lado ou empilhado</string>
+    <string name="game_bar_category_gestures">Controles por gestos da sobreposição</string>
+    <string name="game_bar_single_tap_title">Ativar toque único para alternar</string>
+    <string name="game_bar_single_tap_summary">Tocar uma vez para alternar entre os formatos completo e mínimo da sobreposição</string>
+    <string name="game_bar_double_tap_title">Ativar toque duplo para capturar</string>
+    <string name="game_bar_double_tap_summary">Tocar duas vezes na sobreposição para iniciar/parar a captura de logs</string>
+    <string name="game_bar_longpress_title">Ativar toque longo</string>
+    <string name="game_bar_longpress_summary">Pressionar e segurar a sobreposição para acessar as configurações da GameBar</string>
+    <string name="game_bar_longpress_timeout_title">Duração do toque longo</string>
+    <string name="game_bar_longpress_timeout_summary">Definir a duração necessária do toque longo na sobreposição</string>
+    <string name="game_bar_category_capture_logs">Captura de logs</string>
+    <string name="game_bar_capture_start_title">Iniciar registro</string>
+    <string name="game_bar_capture_start_summary">Começar a capturar dados de FPS e desempenho em tempo real</string>
+    <string name="game_bar_capture_stop_title">Parar registro</string>
+    <string name="game_bar_capture_stop_summary">Parar de capturar dados de FPS e desempenho em tempo real</string>
+    <string name="game_bar_capture_export_title">Exportar dados de log da GameBar</string>
+    <string name="game_bar_capture_export_summary">Salvar os dados de FPS e desempenho capturados como um arquivo CSV</string>
+    <string name="game_bar_category_per_app">GameBar por aplicativo</string>
+    <string name="game_bar_auto_enable_title">Ativar a GameBar automaticamente para apps selecionados</string>
+    <string name="game_bar_auto_enable_summary">Se ativado, os apps selecionados ativam a GameBar automaticamente mesmo com o botão principal desligado</string>
+    <string name="game_bar_per_app_config_title">Configurar apps</string>
+    <string name="game_bar_per_app_config_summary">Escolher quais apps ativam a GameBar automaticamente</string>
+
+    <string name="others_group_title">Outros</string>
+
+    <string name="thermal_default_desc">Comportamento padrão do sistema, sem ajuste térmico por app.</string>
+    <string name="thermal_benchmark_desc">Desempenho máximo com limites térmicos relaxados. O aparelho pode esquentar.</string>
+    <string name="thermal_browser_desc">Ajuste equilibrado para navegar na web e ler.</string>
+    <string name="thermal_camera_desc">Ajustado para tirar fotos e gravar vídeos.</string>
+    <string name="thermal_dialer_desc">Ajuste leve para chamadas de voz, com pouco calor e consumo.</string>
+    <string name="thermal_gaming_desc">Desempenho sustentado para jogos, permitindo temperaturas maiores.</string>
+    <string name="thermal_streaming_desc">Ajuste equilibrado para sessões longas de streaming de vídeo e música.</string>
+    <string name="thermal_search_hint">Pesquisar apps</string>
+    <string name="thermal_search_hint_short">Pesquisar\u2026</string>
+    <string name="thermal_profile_footer">O perfil selecionado é aplicado automaticamente enquanto o app está em uso.</string>
+
+</resources>
