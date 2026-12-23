@@ -1,0 +1,10 @@
+# Platform users of /dev/ion on this ION kernel (see vendor/ion.te). Apps and media map gralloc
+# buffers through it.
+allow {
+    appdomain
+    bootanim
+    mediaserver
+    mediaswcodec
+    surfaceflinger
+    system_server
+} ion_device:chr_file r_file_perms;
