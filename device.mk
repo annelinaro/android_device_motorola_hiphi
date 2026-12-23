@@ -155,3 +155,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.display.composer-service \
     vendor.qti.hardware.display.demura-service
+
+PRODUCT_PACKAGES += \
+    android.hardware.drm-service.clearkey
