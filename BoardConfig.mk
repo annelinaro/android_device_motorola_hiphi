@@ -168,3 +168,5 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 include vendor/motorola/sm8475-common/BoardConfigVendor.mk
 
 DEVICE_PATH := device/motorola/hiphi
+
+TARGET_BOOTLOADER_BOARD_NAME := hiphi
