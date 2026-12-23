@@ -8,6 +8,5 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.3-service\.moto_sm8475_fod u:object_r:hal_fingerprint_default_exec:s0
 
 # Touch
-/vendor/bin/hw/vendor\.lineage\.touch-service\.moto_sm8475 u:object_r:hal_lineage_touch_default_exec:s0
 
 /vendor/bin/hw/android\.hardware\.nfc-service\.st    u:object_r:hal_nfc_default_exec:s0
