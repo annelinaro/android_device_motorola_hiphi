@@ -215,3 +215,6 @@ PRODUCT_PACKAGES += \
     MotoActions \
     MotoCommonOverlay \
     MotoExtTelephony
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-qti-phone.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-qti-phone.xml
