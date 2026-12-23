@@ -1,0 +1,2 @@
+persist.sys.touch.high_polling    u:object_r:touch_high_polling_prop:s0 exact bool
+persist.sys.charge_limit          u:object_r:charge_limit_prop:s0 exact bool
