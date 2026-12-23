@@ -1,0 +1,1 @@
+typeattribute vendor_hal_dspmanager_aidlservice isolated_compute_allowed_service;
