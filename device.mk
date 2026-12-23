@@ -382,3 +382,6 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, vendor/motorola/sm8475-common/sm8475-common-vendor.mk)
 
 TARGET_IS_VAB := true
+
+TARGET_SCREEN_HEIGHT := 2400
+TARGET_SCREEN_WIDTH := 1080
