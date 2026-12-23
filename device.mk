@@ -40,3 +40,5 @@ PRODUCT_PROPERTY_OVERRIDES += \
     log.tag.PLUGIN=V \
     log.tag.agm_client_wrapper=V \
     vendor.usb.use_gadget_hal=1
+
+$(call soong_config_set_bool,rmnetctl,old_rmnet_data,true)
