@@ -63,3 +63,15 @@ TARGET_COMMON_QTI_COMPONENTS += \
     wlan
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
+
+PRODUCT_PACKAGES += \
+    FrameworksResCommon \
+    FrameworksResProduct \
+    FrameworksResTarget \
+    NcmTetheringOverlay \
+    SettingsResCommon \
+    SystemUIResCommon \
+    TelephonyResCommon \
+    TelephonyResProduct \
+    WifiResCommon \
+    WifiResTarget
