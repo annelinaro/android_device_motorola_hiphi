@@ -362,3 +362,10 @@ DEVICE_FRAMEWORK_MANIFEST_FILE += device/motorola/hiphi/vintf/framework_manifest
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     hardware/motorola/vintf/device_framework_matrix.xml
 DEVICE_MANIFEST_FILE += device/motorola/hiphi/vintf/manifest.xml
+
+PRODUCT_PACKAGES += \
+    android.hardware.wifi-service \
+    hostapd \
+    libwifi-hal-qcom \
+    wpa_supplicant \
+    wpa_supplicant.conf
