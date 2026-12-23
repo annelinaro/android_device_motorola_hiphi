@@ -21,3 +21,27 @@ cc_library_shared {
     vendor: true,
     srcs: ["displaydebug.cpp"],
 }
+
+cc_library_shared {
+    name: "libqdutils",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
+
+cc_library_shared {
+    name: "libdisplayconfig.qti",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
+
+cc_library_shared {
+    name: "vendor.qti.hardware.AGMIPC@1.0",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
+
+cc_library_shared {
+    name: "vendor.qti.hardware.pal@1.0",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
