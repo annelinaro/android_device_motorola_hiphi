@@ -3,3 +3,9 @@ cc_library_shared {
     vendor: true,
     srcs: ["displaydebug.cpp"],
 }
+
+cc_library_shared {
+    name: "libdrmutils",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
