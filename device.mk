@@ -13,3 +13,5 @@ PRODUCT_PACKAGES += \
     vendor_super_modem_mountpoint
 
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
+
+PRODUCT_ENABLE_UFFD_GC := true
