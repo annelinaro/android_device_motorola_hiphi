@@ -1,0 +1,7 @@
+# MotoActions (system uid) toggles the high touch polling rate
+set_prop(system_app, touch_high_polling_prop)
+# MotoActions (system uid) toggles the charge limit
+set_prop(system_app, charge_limit_prop)
+
+allow system_app sysfs_thermal:file { getattr open read };
+allow system_app proc_stat:file { getattr open read };
