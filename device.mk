@@ -415,3 +415,8 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.1-service.hiphi
+
+PRODUCT_PACKAGES += \
+    init.mmi.overlay.rc \
+    init.vendor.st21nfc.rc \
+    init.oem.fingerprint2.sh
