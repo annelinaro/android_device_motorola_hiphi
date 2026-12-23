@@ -294,3 +294,8 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     rfs_msm_mpss_readonly_vendor_fsg_symlink
+
+PRODUCT_PACKAGES += \
+    sensors.dynamic_sensor_hal \
+    sensors.moto_ext \
+    android.hardware.sensors-service.multihal
