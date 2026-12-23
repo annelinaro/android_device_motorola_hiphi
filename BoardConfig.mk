@@ -80,3 +80,5 @@ SOONG_CONFIG_android_hardware_audio_run_64bit := true
 TARGET_POWERHAL_MODE_EXT := device/motorola/hiphi/power/power-mode-ext.cpp
 
 TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/config.fs
+
+BOARD_VENDOR_QCOM_GPS_LOC_API_HARDWARE := default
