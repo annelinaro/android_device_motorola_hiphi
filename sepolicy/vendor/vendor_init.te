@@ -1,0 +1,6 @@
+set_prop(vendor_init, audio_prop)
+set_prop(vendor_init, vendor_cnd_prop)
+set_prop(vendor_init, vendor_data_qmipriod_prop)
+set_prop(vendor_init, vendor_data_shsusr_prop)
+dontaudit vendor_init vendor_persist_camera_prop:property_service set;
+allow vendor_init vendor_proc_swappiness:file write;
