@@ -1,0 +1,455 @@
+diff --git a/system/alarm/Android.bp b/system/alarm/Android.bp
+index 5d5c429..7030eb7 100644
+--- a/system/alarm/Android.bp
++++ b/system/alarm/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ android_app_import {
+diff --git a/system/audio/Android.bp b/system/audio/Android.bp
+index e5b4aad..31bccd6 100644
+--- a/system/audio/Android.bp
++++ b/system/audio/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/system/av/Android.bp b/system/av/Android.bp
+index 34a016c..b965f12 100644
+--- a/system/av/Android.bp
++++ b/system/av/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/system/bt/Android.bp b/system/bt/Android.bp
+index da923cc..98c8614 100644
+--- a/system/bt/Android.bp
++++ b/system/bt/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/system/display/Android.bp b/system/display/Android.bp
+index a403f7a..973f877 100644
+--- a/system/display/Android.bp
++++ b/system/display/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/system/gps/Android.bp b/system/gps/Android.bp
+index b5fc90a..9c89915 100644
+--- a/system/gps/Android.bp
++++ b/system/gps/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/system/telephony",
+     ],
+ }
+diff --git a/system/nfc/Android.bp b/system/nfc/Android.bp
+index a7e9c4a..4803b2f 100644
+--- a/system/nfc/Android.bp
++++ b/system/nfc/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_binary {
+diff --git a/system/perf/Android.bp b/system/perf/Android.bp
+index 960614e..f6f3805 100644
+--- a/system/perf/Android.bp
++++ b/system/perf/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/system/telephony/Android.bp b/system/telephony/Android.bp
+index 0789c7c..b88135a 100644
+--- a/system/telephony/Android.bp
++++ b/system/telephony/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/system/perf",
+     ],
+ }
+diff --git a/system/wfd/Android.bp b/system/wfd/Android.bp
+index 08219cb..44808dd 100644
+--- a/system/wfd/Android.bp
++++ b/system/wfd/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/system/av",
+     ],
+ }
+diff --git a/vendor/adreno/r/Android.bp b/vendor/adreno/r/Android.bp
+index 6857f37..c2196f8 100644
+--- a/vendor/adreno/r/Android.bp
++++ b/vendor/adreno/r/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/vendor/adreno/s/Android.bp b/vendor/adreno/s/Android.bp
+index 84b92e3..0267637 100644
+--- a/vendor/adreno/s/Android.bp
++++ b/vendor/adreno/s/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/vendor/adreno/t/Android.bp b/vendor/adreno/t/Android.bp
+index 84b92e3..0267637 100644
+--- a/vendor/adreno/t/Android.bp
++++ b/vendor/adreno/t/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/vendor/adreno/u/Android.bp b/vendor/adreno/u/Android.bp
+index 22ebbee..4b962c7 100644
+--- a/vendor/adreno/u/Android.bp
++++ b/vendor/adreno/u/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/perf",
+     ],
+ }
+diff --git a/vendor/alarm/Android.bp b/vendor/alarm/Android.bp
+index 39fdc37..5a83a93 100644
+--- a/vendor/alarm/Android.bp
++++ b/vendor/alarm/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/vendor/charging/Android.bp b/vendor/charging/Android.bp
+index 70bc6ac..d2345b1 100644
+--- a/vendor/charging/Android.bp
++++ b/vendor/charging/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_binary {
+diff --git a/vendor/display/4.14/Android.bp b/vendor/display/4.14/Android.bp
+index abee724..22f3f6c 100644
+--- a/vendor/display/4.14/Android.bp
++++ b/vendor/display/4.14/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/qseecomd-legacy",
+         "vendor/qcom/common/vendor/qseecomd",
+     ],
+diff --git a/vendor/display/4.19/Android.bp b/vendor/display/4.19/Android.bp
+index b3a7bf6..17d57da 100644
+--- a/vendor/display/4.19/Android.bp
++++ b/vendor/display/4.19/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/qseecomd-legacy",
+         "vendor/qcom/common/vendor/qseecomd",
+     ],
+diff --git a/vendor/display/4.9/Android.bp b/vendor/display/4.9/Android.bp
+index e9ab897..eadc6de 100644
+--- a/vendor/display/4.9/Android.bp
++++ b/vendor/display/4.9/Android.bp
+@@ -3,5 +3,8 @@
+ // This file is generated by device/qcom/common/vendor//setup-makefiles.sh
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+diff --git a/vendor/display/5.10/Android.bp b/vendor/display/5.10/Android.bp
+index f4911f9..6ff0095 100644
+--- a/vendor/display/5.10/Android.bp
++++ b/vendor/display/5.10/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/display",
+         "vendor/qcom/common/vendor/qseecomd-legacy",
+         "vendor/qcom/common/vendor/qseecomd",
+diff --git a/vendor/display/5.15/Android.bp b/vendor/display/5.15/Android.bp
+index 7adc9aa..aa63f84 100644
+--- a/vendor/display/5.15/Android.bp
++++ b/vendor/display/5.15/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/display",
+         "vendor/qcom/common/vendor/qseecomd-legacy",
+         "vendor/qcom/common/vendor/qseecomd",
+diff --git a/vendor/display/5.4/Android.bp b/vendor/display/5.4/Android.bp
+index 2fc2fad..cd165cd 100644
+--- a/vendor/display/5.4/Android.bp
++++ b/vendor/display/5.4/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/display",
+         "vendor/qcom/common/vendor/qseecomd-legacy",
+         "vendor/qcom/common/vendor/qseecomd",
+diff --git a/vendor/display/Android.bp b/vendor/display/Android.bp
+index 8988a2b..f67d311 100644
+--- a/vendor/display/Android.bp
++++ b/vendor/display/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/vendor/dsprpcd/Android.bp b/vendor/dsprpcd/Android.bp
+index 28ad084..56ceec5 100644
+--- a/vendor/dsprpcd/Android.bp
++++ b/vendor/dsprpcd/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/qseecomd-legacy",
+         "vendor/qcom/common/vendor/qseecomd",
+     ],
+diff --git a/vendor/gps-legacy/Android.bp b/vendor/gps-legacy/Android.bp
+index 39fc75e..0844b30 100644
+--- a/vendor/gps-legacy/Android.bp
++++ b/vendor/gps-legacy/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/display/4.19",
+         "vendor/qcom/common/vendor/display/5.4",
+         "vendor/qcom/common/vendor/qseecomd-legacy",
+diff --git a/vendor/keymaster/Android.bp b/vendor/keymaster/Android.bp
+index 4e8fa41..800ab4a 100644
+--- a/vendor/keymaster/Android.bp
++++ b/vendor/keymaster/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/qseecomd-legacy",
+         "vendor/qcom/common/vendor/qseecomd",
+     ],
+diff --git a/vendor/media/5.10/Android.bp b/vendor/media/5.10/Android.bp
+index df35865..e2730c3 100644
+--- a/vendor/media/5.10/Android.bp
++++ b/vendor/media/5.10/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/media/5.10",
+     ],
+ }
+diff --git a/vendor/media/5.4/Android.bp b/vendor/media/5.4/Android.bp
+index eaa7f33..2fe4282 100644
+--- a/vendor/media/5.4/Android.bp
++++ b/vendor/media/5.4/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/vendor/media/legacy/Android.bp b/vendor/media/legacy/Android.bp
+index 4774046..8641f35 100644
+--- a/vendor/media/legacy/Android.bp
++++ b/vendor/media/legacy/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/dsprpcd",
+     ],
+ }
+diff --git a/vendor/nfc/nq/Android.bp b/vendor/nfc/nq/Android.bp
+index 550eb73..ebffa84 100644
+--- a/vendor/nfc/nq/Android.bp
++++ b/vendor/nfc/nq/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_binary {
+diff --git a/vendor/perf/Android.bp b/vendor/perf/Android.bp
+index 4938354..cb03acd 100644
+--- a/vendor/perf/Android.bp
++++ b/vendor/perf/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/display/4.19",
+         "vendor/qcom/common/vendor/display/5.10",
+         "vendor/qcom/common/vendor/display/5.15",
+diff --git a/vendor/qseecomd-legacy/Android.bp b/vendor/qseecomd-legacy/Android.bp
+index 5c13ba8..e4d0df4 100644
+--- a/vendor/qseecomd-legacy/Android.bp
++++ b/vendor/qseecomd-legacy/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/keymaster",
+     ],
+ }
+diff --git a/vendor/qseecomd/Android.bp b/vendor/qseecomd/Android.bp
+index 5c13ba8..e4d0df4 100644
+--- a/vendor/qseecomd/Android.bp
++++ b/vendor/qseecomd/Android.bp
+@@ -4,6 +4,7 @@
+ 
+ soong_namespace {
+     imports: [
++        "device/motorola/hiphi",
+         "vendor/qcom/common/vendor/keymaster",
+     ],
+ }
+diff --git a/vendor/wlan-legacy/Android.bp b/vendor/wlan-legacy/Android.bp
+index 748df27..183064f 100644
+--- a/vendor/wlan-legacy/Android.bp
++++ b/vendor/wlan-legacy/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
+diff --git a/vendor/wlan/Android.bp b/vendor/wlan/Android.bp
+index ee1953e..27c64c8 100644
+--- a/vendor/wlan/Android.bp
++++ b/vendor/wlan/Android.bp
+@@ -3,6 +3,9 @@
+ //
+ 
+ soong_namespace {
++    imports: [
++        "device/motorola/hiphi",
++    ],
+ }
+ 
+ cc_prebuilt_library_shared {
