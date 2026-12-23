@@ -142,3 +142,5 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES_DEBUG += \
     bootctl
+
+$(call soong_config_set_bool,stagefright,target_disable_thumbnail_block_model,true)
