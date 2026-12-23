@@ -1,0 +1,9 @@
+android_app {
+    name: "HiphiParts",
+    srcs: ["src/**/*.java"],
+    certificate: "platform",
+    platform_apis: true,
+    system_ext_specific: true,
+    privileged: true,
+    static_libs: ["co.aospa.resources"],
+}
