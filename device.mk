@@ -46,6 +46,7 @@ $(call soong_config_set_bool,rmnetctl,old_rmnet_data,true)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
 TARGET_BOARD_PLATFORM := taro
+TARGET_KERNEL_VERSION := 5.10
 
 PRODUCT_SOONG_NAMESPACES += device/qcom/common/vendor/telephony
 
@@ -54,6 +55,7 @@ TARGET_COMMON_QTI_COMPONENTS += \
     av \
     bt \
     display \
+    gps \
     media \
     overlay \
     perf \
