@@ -205,3 +205,8 @@ PRODUCT_PACKAGES += \
     init.qcom.sh
 
 $(call soong_config_set_bool,libion,legacy_impl,true)
+
+PRODUCT_PACKAGES += \
+    ipacm \
+    IPACM_cfg.xml \
+    IPACM_Filter_cfg.xml
