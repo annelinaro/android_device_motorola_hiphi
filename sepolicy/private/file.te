@@ -1,0 +1,7 @@
+# keystore2 software-attestation compat config + keybox, read by the keystore
+# domain (keystore2) on devices whose TEE cannot produce hardware attestation
+# (lahaina/tundra returns Keymaster -10003 with an unlocked bootloader). The
+# keystore_compat "generate" mode signs a full chain with the loaded keybox at
+# the keystore2 level. Written under /data/system/keystore_compat. Additive only:
+# nothing here touches the TEE, keymaster, patch levels, or existing rules.
+type keystore_compat_data_file, file_type, data_file_type, core_data_file_type;
