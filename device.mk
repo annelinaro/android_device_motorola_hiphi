@@ -210,3 +210,8 @@ PRODUCT_PACKAGES += \
     ipacm \
     IPACM_cfg.xml \
     IPACM_Filter_cfg.xml
+
+PRODUCT_PACKAGES += \
+    MotoActions \
+    MotoCommonOverlay \
+    MotoExtTelephony
