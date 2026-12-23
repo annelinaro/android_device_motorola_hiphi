@@ -139,3 +139,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti \
     android.hardware.boot-service.qti.recovery
+
+PRODUCT_PACKAGES_DEBUG += \
+    bootctl
