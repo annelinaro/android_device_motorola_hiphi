@@ -63,3 +63,9 @@ cc_library_shared {
     vendor: true,
     srcs: ["displaydebug.cpp"],
 }
+
+cc_library_shared {
+    name: "libgralloc.qti",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
