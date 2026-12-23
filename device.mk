@@ -328,3 +328,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     qcrilNrDb_vendor
+
+PRODUCT_PACKAGES += \
+    android.hardware.thermal-service.qti
