@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    
+    <dimen name="status_bar_height_portrait">90px</dimen>
+
+    
+    <dimen name="status_bar_height_landscape">24dp</dimen>
+
+    
+    <dimen name="rounded_corner_radius">75px</dimen>
+
+    
+    <dimen name="rounded_corner_radius_top">75px</dimen>
+
+    
+    <dimen name="rounded_corner_radius_bottom">75px</dimen>
+</resources>
