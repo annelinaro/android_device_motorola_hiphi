@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    
+    <bool name="config_smart_battery_available">true</bool>
+
+    
+    <bool name="config_useDevInputEventForAudioJack">true</bool>
+
+    
+    <string-array name="config_telephonyEuiccDeviceCapabilities" translatable="false">
+        <item>gsm,9</item>
+        <item>utran,9</item>
+        <item>eutran,16</item>
+        <item>nrepc,16</item>
+        <item>nr5gc,16</item>
+    </string-array>
+
+    
+    <string-array name="config_defaultPinnerServiceFiles" translatable="false">
+        <item>"/apex/com.android.art/javalib/core-libart.jar"</item>
+        <item>"/apex/com.android.art/javalib/core-oj.jar"</item>
+        <item>"/apex/com.android.media/javalib/updatable-media.jar"</item>
+        <item>"/system/bin/surfaceflinger"</item>
+        <item>"/system/framework/framework.jar"</item>
+        <item>"/system/framework/services.jar"</item>
+        <item>"/system/lib64/libhwui.so"</item>
+        <item>"/system_ext/priv-app/SystemUI/SystemUI.apk"</item>
+        <item>"/vendor/lib64/libllvm-glnext.so"</item>
+        <item>"/vendor/lib64/libllvm-qgl.so"</item>
+        <item>"/vendor/lib64/libsdmextension.so"</item>
+    </string-array>
+
+    
+    <bool name="config_pinnerCameraApp">true</bool>
+</resources>
