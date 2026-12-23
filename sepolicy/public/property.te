@@ -1,0 +1,5 @@
+# High touch polling rate switch (MotoActions -> vendor init writes the touchscreen node)
+system_public_prop(touch_high_polling_prop)
+
+# Limit charging to 80% switch (MotoActions -> vendor init programs qpnp_adaptive_charge)
+system_public_prop(charge_limit_prop)
