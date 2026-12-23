@@ -42,3 +42,5 @@ PRODUCT_PROPERTY_OVERRIDES += \
     vendor.usb.use_gadget_hal=1
 
 $(call soong_config_set_bool,rmnetctl,old_rmnet_data,true)
+
+$(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
