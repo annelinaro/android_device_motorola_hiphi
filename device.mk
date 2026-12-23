@@ -48,3 +48,16 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 TARGET_BOARD_PLATFORM := taro
 
 PRODUCT_SOONG_NAMESPACES += device/qcom/common/vendor/telephony
+
+TARGET_COMMON_QTI_COMPONENTS += \
+    audio \
+    av \
+    bt \
+    display \
+    media \
+    overlay \
+    perf \
+    usb \
+    vibrator \
+    wfd \
+    wlan
