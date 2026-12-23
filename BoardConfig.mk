@@ -136,3 +136,7 @@ else
 AVB_CUSTOM_ALGORITHM := SHA256_RSA2048
 AVB_CUSTOM_KEY_PATH := external/avb/test/data/testkey_rsa2048.pem
 endif
+
+ifneq ($(WITH_AVB),true)
+BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
+endif
