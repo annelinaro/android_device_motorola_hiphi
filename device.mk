@@ -203,3 +203,5 @@ PRODUCT_PACKAGES += \
     init.qcom.early_boot.sh \
     init.qcom.post_boot.sh \
     init.qcom.sh
+
+$(call soong_config_set_bool,libion,legacy_impl,true)
