@@ -51,3 +51,9 @@ cc_library_shared {
     vendor: true,
     srcs: ["displaydebug.cpp"],
 }
+
+cc_library_shared {
+    name: "libqdMetaData",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
