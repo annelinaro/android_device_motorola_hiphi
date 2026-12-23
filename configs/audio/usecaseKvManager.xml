@@ -1,0 +1,1140 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<graph_key_value_pair_info>
+    <streams>
+        
+        <stream type="PAL_STREAM_LOW_LATENCY">
+            <keys_and_values Direction="TX" Instance="1">
+                
+                <graph_kv key="0xB1000000" value="0xB1000009"/>
+            </keys_and_values>
+            <keys_and_values Direction="RX" Instance="1">
+                
+                <graph_kv key="0xA1000000" value="0xA100000E"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+            <keys_and_values Direction="RX" Instance="2">
+                
+                <graph_kv key="0xA1000000" value="0xA100000E"/>
+                
+                <graph_kv key="0xAB000000" value="0x2"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_DEEP_BUFFER">
+            <keys_and_values Direction="RX" Instance="1">
+                
+                <graph_kv key="0xA1000000" value="0xA1000001"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+            <keys_and_values Direction="RX" Instance="2">
+                
+                <graph_kv key="0xA1000000" value="0xA1000001"/>
+                
+                <graph_kv key="0xAB000000" value="0x2"/>
+            </keys_and_values>
+            <keys_and_values Direction="TX" Instance="1">
+                
+                <graph_kv key="0xB1000000" value="0xB1000001"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+            <keys_and_values Direction="TX" Instance="2">
+                
+                <graph_kv key="0xB1000000" value="0xB1000001"/>
+                
+                <graph_kv key="0xAB000000" value="0x2"/>
+            </keys_and_values>
+        </stream>
+        <stream type="PAL_STREAM_VOICE_RECOGNITION">
+            <keys_and_values Direction="TX" Instance="1">
+                
+                <graph_kv key="0xB1000000" value="0xB1000011"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_COMPRESSED">
+            <keys_and_values Direction="RX" Instance="1">
+                
+                <graph_kv key="0xA1000000" value="0xA100000A"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_VOIP_RX">
+            <keys_and_values>
+                
+                <graph_kv key="0xA1000000" value="0xA1000005"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_VOIP_TX">
+            <keys_and_values>
+                
+                <graph_kv key="0xB1000000" value="0xB1000004"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_VOICE_CALL_MUSIC">
+            <keys_and_values>
+                
+                <graph_kv key="0xA1000000" value="0xA1000013"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_GENERIC">
+            <keys_and_values Direction="RX">
+                
+                <graph_kv key="0xA1000000" value="0xA1000014"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_VOICE_CALL_RECORD">
+            <keys_and_values>
+                
+                <graph_kv key="0xB1000000" value="0xB100000C"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_VOICE_CALL">
+            <keys_and_values Direction="RX" VSID="VOICEMMODE1,VOICEMMODE2,VOICELBMMODE1,VOICELBMMODE2">
+                
+                <graph_kv key="0xA1000000" value="0xA1000010"/>
+                
+                <graph_kv key="0xB3000000" value="0xB3000001"/>
+            </keys_and_values>
+            <keys_and_values Direction="TX" VSID="VOICEMMODE1,VOICEMMODE2,VOICELBMMODE1,VOICELBMMODE2">
+                
+                <graph_kv key="0xB1000000" value="0xB1000007"/>
+                
+                <graph_kv key="0xB3000000" value="0xB3000001"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_LOOPBACK">
+            <keys_and_values Direction="RX" SubType="PAL_STREAM_LOOPBACK_HFP_RX">
+                
+                <graph_kv key="0xA1000000" value="0xA100000C"/>
+            </keys_and_values>
+            <keys_and_values Direction="TX" SubType="PAL_STREAM_LOOPBACK_HFP_RX">
+                
+                <graph_kv key="0xB1000000" value="0xB1000005"/>
+            </keys_and_values>
+            <keys_and_values Direction="RX_TX" SubType="PAL_STREAM_LOOPBACK_PCM,PAL_STREAM_LOOPBACK_FM">
+                
+                <graph_kv key="0xA1000000" value="0xA1000003"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_VOICE_UI">
+            <keys_and_values VUIModuleType="GMM" Instance="1">
+                
+                <graph_kv key="0xBC000000" value="0xBC000005"/>
+                
+                <graph_kv key="0xB1000000" value="0xB1000003"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+            <keys_and_values VUIModuleType="GMM" Instance="2">
+                
+                <graph_kv key="0xBC000000" value="0xBC000005"/>
+                
+                <graph_kv key="0xB1000000" value="0xB1000003"/>
+                
+                <graph_kv key="0xAB000000" value="0x2"/>
+            </keys_and_values>
+            <keys_and_values VUIModuleType="PDK" Instance="1">
+                
+                <graph_kv key="0xBC000000" value="0xBC000006"/>
+                
+                <graph_kv key="0xB1000000" value="0xB1000003"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+            <keys_and_values VUIModuleType="HOTWORD" Instance="1">
+                
+                <graph_kv key="0xBC000000" value="0xBC000002"/>
+                
+                <graph_kv key="0xB1000000" value="0xB1000003"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_PCM_OFFLOAD">
+            <keys_and_values Direction="RX" Instance="1">
+                
+                <graph_kv key="0xA1000000" value="0xA100000F"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_ULTRA_LOW_LATENCY">
+            <keys_and_values Direction="RX" Instance="1">
+                
+                <graph_kv key="0xA1000000" value="0xA1000011"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+            <keys_and_values Direction="RX" Instance="2">
+                
+                <graph_kv key="0xA1000000" value="0xA1000011"/>
+                
+                <graph_kv key="0xAB000000" value="0x2"/>
+            </keys_and_values>
+            <keys_and_values Direction="TX" Instance="1">
+                
+                <graph_kv key="0xB1000000" value="0xB100000A"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_PROXY">
+            <keys_and_values Direction="TX">
+                
+                <graph_kv key="0xB1000000" value="0xB100000B"/>
+            </keys_and_values>
+            <keys_and_values Direction="TX" SubType="PAL_STREAM_PROXY_TX_WFD">
+                
+                <graph_kv key="0xB1000000" value="0xB100000B"/>
+                
+                <graph_kv key="0xD1000000" value="0xD1000002"/>
+            </keys_and_values>
+            <keys_and_values Direction="TX" SubType="PAL_STREAM_PROXY_TX_TELEPHONY_RX">
+                
+                <graph_kv key="0xB1000000" value="0xB100000B"/>
+                
+                <graph_kv key="0xD1000000" value="0xD1000003"/>
+            </keys_and_values>
+            <keys_and_values Direction="RX">
+                
+                <graph_kv key="0xA1000000" value="0xA1000012"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_NON_TUNNEL">
+            <keys_and_values AudioFormat="PAL_AUDIO_FMT_PCM" Instance="1">
+                
+                <graph_kv key="0xD3000000" value="0xD2000002"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+            <keys_and_values AudioFormat="PAL_AUDIO_FMT_NON_PCM" Instance="1">
+                
+                <graph_kv key="0xD3000000" value="0xD2000001"/>
+                
+                <graph_kv key="0xAB000000" value="0x1"/>
+            </keys_and_values>
+            <keys_and_values AudioFormat="PAL_AUDIO_FMT_PCM" Instance="2">
+                
+                <graph_kv key="0xD3000000" value="0xD2000002"/>
+                
+                <graph_kv key="0xAB000000" value="0x2"/>
+            </keys_and_values>
+            <keys_and_values AudioFormat="PAL_AUDIO_FMT_NON_PCM" Instance="2">
+                
+                <graph_kv key="0xD3000000" value="0xD2000001"/>
+                
+                <graph_kv key="0xAB000000" value="0x2"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_HAPTICS">
+            <keys_and_values>
+                
+                <graph_kv key="0xA1000000" value="0xA1000015"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_RAW">
+            <keys_and_values Direction="TX">
+                
+                <graph_kv key="0xB1000000" value="0xB1000009"/>
+            </keys_and_values>
+            <keys_and_values Direction="RX_TX">
+                
+                <graph_kv key="0xA1000000" value="0xA1000003"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_ACD">
+            <keys_and_values ACDModuleType="QC_ACD">
+                
+                <graph_kv key="0xBC000000" value="0xBC000007"/>
+                
+                <graph_kv key="0xB1000000" value="0xB100000D"/>
+            </keys_and_values>
+        </stream>
+        
+        <stream type="PAL_STREAM_SENSOR_PCM_DATA">
+            <keys_and_values ACDModuleType="QC_SENSOR_PCM_DATA">
+                
+                <graph_kv key="0xB1000000" value="0xB100000E"/>
+            </keys_and_values>
+        </stream>
+    </streams>
+    <streampps>
+        
+        <streampp type="PAL_STREAM_VOICE_CALL">
+            <keys_and_values>
+                
+                <graph_kv key="0xAF000000" value="0xAF000001"/>
+            </keys_and_values>
+        </streampp>
+    </streampps>
+    <devices>
+        
+        <device id="PAL_DEVICE_OUT_SPEAKER">
+            <keys_and_values>
+                
+                <graph_kv key="0xA2000000" value="0xA2000001"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_HANDSET">
+            <keys_and_values>
+                
+                <graph_kv key="0xA2000000" value="0xA2000004"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_AUX_DIGITAL,PAL_DEVICE_OUT_AUX_DIGITAL_1,PAL_DEVICE_OUT_HDMI">
+            <keys_and_values>
+                
+                <graph_kv key="0xA2000000" value="0xA2000006"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_WIRED_HEADSET,PAL_DEVICE_OUT_WIRED_HEADPHONE,PAL_DEVICE_OUT_LINE">
+            <keys_and_values>
+                
+                <graph_kv key="0xA2000000" value="0xA2000002"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_USB_HEADSET,PAL_DEVICE_OUT_USB_DEVICE">
+            <keys_and_values>
+                
+                <graph_kv key="0xA2000000" value="0xA2000005"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_HANDSET_MIC">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+            </keys_and_values>
+            <keys_and_values SidetoneMode="SW">
+                
+                <graph_kv key="0xBA000000" value="0xBA000001"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_SPEAKER_MIC">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+            </keys_and_values>
+            <keys_and_values SidetoneMode="SW">
+                
+                <graph_kv key="0xBA000000" value="0xBA000001"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_WIRED_HEADSET">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA3000003"/>
+            </keys_and_values>
+            <keys_and_values SidetoneMode="SW">
+                
+                <graph_kv key="0xBA000000" value="0xBA000001"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_USB_DEVICE,PAL_DEVICE_IN_USB_HEADSET">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA3000005"/>
+            </keys_and_values>
+            <keys_and_values SidetoneMode="SW">
+                
+                <graph_kv key="0xBA000000" value="0xBA000001"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_HANDSET_VA_MIC">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA3000006"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_HEADSET_VA_MIC">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA3000007"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_PROXY">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA3000008"/>
+            </keys_and_values>
+            <keys_and_values SubType="PAL_STREAM_PROXY_TX_WFD">
+                
+                <graph_kv key="0xA3000000" value="0xA3000008"/>
+                
+                <graph_kv key="0xD1000000" value="0xD1000002"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_PROXY">
+            <keys_and_values>
+                
+                <graph_kv key="0xA2000000" value="0xA2000007"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_TELEPHONY_RX">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA3000008"/>
+            </keys_and_values>
+            <keys_and_values SubType="PAL_STREAM_PROXY_TX_TELEPHONY_RX">
+                
+                <graph_kv key="0xA3000000" value="0xA3000008"/>
+                
+                <graph_kv key="0xD1000000" value="0xD1000003"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_VI_FEEDBACK">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA3000009"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_HEARING_AID">
+            <keys_and_values>
+                
+                <graph_kv key="0xA2000000" value="0xA2000008"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_HAPTICS_DEVICE">
+            <keys_and_values>
+                
+                <graph_kv key="0xA2000000" value="0xA2000009"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_FM_TUNER">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA300000A"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_ULTRASOUND">
+            <keys_and_values>
+                
+                <graph_kv key="0xA2000000" value="0xA200000A"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_ULTRASOUND_MIC">
+            <keys_and_values>
+                
+                <graph_kv key="0xA3000000" value="0xA300000B"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_EXT_EC_REF">
+            <keys_and_values>
+                
+                <graph_kv key="0xD7000000" value="0xD7000001"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_BLUETOOTH_A2DP">
+            <keys_and_values CodecFormat="CODEC_TYPE_LDAC" AbrEnabled="TRUE,FALSE" Hostless="TRUE,FALSE">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000002"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000002"/>
+            </keys_and_values>
+            
+            <keys_and_values CodecFormat="CODEC_TYPE_APTX_AD" AbrEnabled="TRUE,FALSE" Hostless="TRUE,FALSE">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000002"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000003"/>
+            </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_LC3" AbrEnabled="TRUE,FALSE" Hostless="TRUE">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000002"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000005"/>
+            </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_LC3" AbrEnabled="TRUE,FALSE" Hostless="FALSE">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000002"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000005"/>
+            </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_AAC" AbrEnabled="TRUE" Hostless="TRUE,FALSE">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000002"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000006"/>
+            </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_AAC,CODEC_TYPE_SBC,CODEC_TYPE_APTX,CODEC_TYPE_APTX_HD,CODEC_TYPE_APTX_DUAL_MONO" AbrEnabled="FALSE" Hostless="TRUE,FALSE">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000002"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000001"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_BLUETOOTH_A2DP">
+            <keys_and_values CodecFormat="CODEC_TYPE_LDAC,CODEC_TYPE_APTX_AD,CODEC_TYPE_AAC" Hostless="TRUE,FALSE">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+               </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_LC3" Hostless="TRUE">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000002"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000005"/>
+            </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_LC3" Hostless="FALSE">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000002"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000005"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_OUT_BLUETOOTH_SCO">
+            <keys_and_values CodecFormat="CODEC_TYPE_INVALID">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000001"/>
+            </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_APTX_AD_SPEECH">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000001"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000004"/>
+            </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_LC3">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000001"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000005"/>
+            </keys_and_values>
+        </device>
+        
+        <device id="PAL_DEVICE_IN_BLUETOOTH_SCO_HEADSET">
+             <keys_and_values CodecFormat="CODEC_TYPE_INVALID">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000001"/>
+            </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_APTX_AD_SPEECH">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000001"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000004"/>
+            </keys_and_values>
+            <keys_and_values CodecFormat="CODEC_TYPE_LC3">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+                
+                <graph_kv key="0xB4000000" value="0xB4000001"/>
+                
+                <graph_kv key="0xB5000000" value="0xB5000005"/>
+            </keys_and_values>
+        </device>
+    </devices>
+    <devicepps>
+        
+        <devicepp id="PAL_DEVICE_OUT_SPEAKER">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER,PAL_STREAM_PCM_OFFLOAD,PAL_STREAM_COMPRESSED,PAL_STREAM_LOW_LATENCY,PAL_STREAM_GENERIC">
+                
+                <graph_kv key="0xA2000000" value="0xA2000001"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_LOW_LATENCY" CustomConfig="speaker-safe">
+                
+                <graph_kv key="0xA2000000" value="0xA2000001"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_RX">
+                
+                <graph_kv key="0xA2000000" value="0xA2000001"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000003"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_LOOPBACK" SubType="PAL_STREAM_LOOPBACK_HFP_RX">
+                
+                <graph_kv key="0xA2000000" value="0xA2000001"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000004"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA2000000" value="0xA2000001"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000005"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_ULTRASOUND">
+                
+                <graph_kv key="0xA2000000" value="0xA2000001"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000006"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_OUT_HANDSET">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER,PAL_STREAM_PCM_OFFLOAD,PAL_STREAM_COMPRESSED,PAL_STREAM_LOW_LATENCY,PAL_STREAM_GENERIC">
+                
+                <graph_kv key="0xA2000000" value="0xA2000004"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_RX">
+                
+                <graph_kv key="0xA2000000" value="0xA2000004"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000003"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA2000000" value="0xA2000004"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000005"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="HAC">
+                
+                <graph_kv key="0xA2000000" value="0xA2000004"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC100001"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_ULTRASOUND">
+                
+                <graph_kv key="0xA2000000" value="0xA2000004"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000006"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="dual-mic-rve">
+                
+                <graph_kv key="0xA2000000" value="0xA2000004"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000007"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_OUT_WIRED_HEADSET,PAL_DEVICE_OUT_WIRED_HEADPHONE,PAL_DEVICE_OUT_LINE">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER,PAL_STREAM_PCM_OFFLOAD,PAL_STREAM_COMPRESSED,PAL_STREAM_LOW_LATENCY,PAL_STREAM_GENERIC">
+                
+                <graph_kv key="0xA2000000" value="0xA2000002"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_RX">
+                
+                <graph_kv key="0xA2000000" value="0xA2000002"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000003"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA2000000" value="0xA2000002"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000005"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_OUT_BLUETOOTH_A2DP">
+            <keys_and_values StreamType="PAL_STREAM_COMPRESSED,PAL_STREAM_DEEP_BUFFER,PAL_STREAM_LOW_LATENCY,PAL_STREAM_PCM_OFFLOAD">
+                
+                <graph_kv key="0xAC000000" value="0xAC000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_RX" >
+                
+                <graph_kv key="0xAC000000" value="0xAC000003"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_OUT_BLUETOOTH_SCO">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER,PAL_STREAM_PCM_OFFLOAD,PAL_STREAM_COMPRESSED,PAL_STREAM_LOW_LATENCY">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_RX">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000003"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA2000000" value="0xA2000003"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000005"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_OUT_HDMI,PAL_DEVICE_OUT_AUX_DIGITAL,PAL_DEVICE_OUT_AUX_DIGITAL_1">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER,PAL_STREAM_PCM_OFFLOAD,PAL_STREAM_COMPRESSED,PAL_STREAM_LOW_LATENCY">
+                
+                <graph_kv key="0xA2000000" value="0xA2000006"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000002"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_OUT_USB_DEVICE,PAL_DEVICE_OUT_USB_HEADSET">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER,PAL_STREAM_PCM_OFFLOAD,PAL_STREAM_COMPRESSED,PAL_STREAM_LOW_LATENCY,PAL_STREAM_GENERIC">
+                
+                <graph_kv key="0xA2000000" value="0xA2000005"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_RX">
+                
+                <graph_kv key="0xA2000000" value="0xA2000005"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000003"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA2000000" value="0xA2000005"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000005"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_OUT_PROXY">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER,PAL_STREAM_PCM_OFFLOAD,PAL_STREAM_COMPRESSED,PAL_STREAM_LOW_LATENCY">
+                
+                <graph_kv key="0xA2000000" value="0xA2000007"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000001"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA2000000" value="0xA2000007"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000005"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_OUT_HEARING_AID">
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA2000000" value="0xA2000008"/>
+                
+                <graph_kv key="0xAC000000" value="0xAC000005"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_IN_HANDSET_MIC">
+            <keys_and_values StreamType="PAL_STREAM_VOICE_RECOGNITION">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000017"/>
+            </keys_and_values>
+
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER" CustomConfig="nn-sm">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000016"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER" CustomConfig="dual-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER" CustomConfig="quad-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000004"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000009"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="dual-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000009"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="quad-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000A"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="nn-sm">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000F"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="dual-mic-rve">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000013"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000D"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" CustomConfig="dual-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000D"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" CustomConfig="quad-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000005"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" CustomConfig="nn-sm">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000010"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" CustomConfig="game_mic_nn-sm">
+                
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000010"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_IN_SPEAKER_MIC">
+            <keys_and_values StreamType="PAL_STREAM_VOICE_RECOGNITION">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000017"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER" CustomConfig="camcorder_audio_zoom">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER" CustomConfig="dual-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000003"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER" CustomConfig="quad-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000004"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000F"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="dual-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000009"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="quad-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000A"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="nn-sm">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000F"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL" CustomConfig="external-device">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000021"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000007"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" CustomConfig="dual-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000D"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" CustomConfig="quad-mic">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000005"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" CustomConfig="nn-sm">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000010"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_LOOPBACK" SubType="PAL_STREAM_LOOPBACK_HFP_TX">
+                
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000006"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_IN_BLUETOOTH_SCO_HEADSET">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000008"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000007"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_RECOGNITION">
+                
+                <graph_kv key="0xA3000000" value="0xA3000002"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000017"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_IN_WIRED_HEADSET">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER">
+                
+                <graph_kv key="0xA3000000" value="0xA3000003"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA3000000" value="0xA3000003"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000008"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX">
+                
+                <graph_kv key="0xA3000000" value="0xA3000003"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000007"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_RECOGNITION">
+                
+                <graph_kv key="0xA3000000" value="0xA3000003"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000017"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_IN_USB_DEVICE,PAL_DEVICE_IN_USB_HEADSET">
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER">
+                
+                <graph_kv key="0xA3000000" value="0xA3000005"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER" CustomConfig="nn-sm">
+                
+                <graph_kv key="0xA3000000" value="0xA3000005"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000002"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_CALL">
+                
+                <graph_kv key="0xA3000000" value="0xA3000005"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000008"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX">
+                
+                <graph_kv key="0xA3000000" value="0xA3000005"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000010"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_RECOGNITION">
+                
+                <graph_kv key="0xA3000000" value="0xA3000005"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000017"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_IN_HANDSET_VA_MIC">
+            <keys_and_values StreamType="PAL_STREAM_ACD,PAL_STREAM_VOICE_UI,PAL_STREAM_SENSOR_PCM_DATA"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_FFECNS,DUAL_MIC_16KHZ_16BIT_FFECNS,TRI_MIC_16KHZ_16BIT_FFECNS,QUAD_MIC_16KHZ_16BIT_FFECNS">
+                
+                <graph_kv key="0xA3000000" value="0xA3000006"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000001"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_SENSOR_PCM_DATA"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_FFEC">
+                
+                <graph_kv key="0xA3000000" value="0xA3000006"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000012"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_UI,PAL_STREAM_SENSOR_PCM_DATA"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_FFNS,DUAL_MIC_16KHZ_16BIT_FFNS,TRI_MIC_16KHZ_16BIT_FFNS,QUAD_MIC_16KHZ_16BIT_FFNS">
+                
+                <graph_kv key="0xA3000000" value="0xA3000006"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000B"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_UI,PAL_STREAM_SENSOR_PCM_DATA"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_RAW_LPI,DUAL_MIC_16KHZ_16BIT_RAW_LPI">
+                
+                <graph_kv key="0xA3000000" value="0xA3000006"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000C"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_UI"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_RAW_NLPI,DUAL_MIC_16KHZ_16BIT_RAW_NLPI">
+                
+                <graph_kv key="0xA3000000" value="0xA3000006"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000E"/>
+            </keys_and_values>
+        </devicepp>
+        
+        <devicepp id="PAL_DEVICE_IN_HEADSET_VA_MIC">
+            <keys_and_values StreamType="PAL_STREAM_ACD,PAL_STREAM_VOICE_UI,PAL_STREAM_SENSOR_PCM_DATA"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_HEADSET_FFECNS">
+                
+                <graph_kv key="0xA3000000" value="0xA3000007"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000001"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_SENSOR_PCM_DATA"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_HEADSET_FFEC">
+                
+                <graph_kv key="0xA3000000" value="0xA3000007"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD000012"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_UI,PAL_STREAM_SENSOR_PCM_DATA"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_HEADSET_FFNS">
+                
+                <graph_kv key="0xA3000000" value="0xA3000007"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000B"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_UI,PAL_STREAM_SENSOR_PCM_DATA"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_HEADSET_RAW_LPI">
+                
+                <graph_kv key="0xA3000000" value="0xA3000007"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000C"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOICE_UI"
+                DevicePPType="SINGLE_MIC_16KHZ_16BIT_HEADSET_RAW_NLPI">
+                
+                <graph_kv key="0xA3000000" value="0xA3000007"/>
+                
+                <graph_kv key="0xAD000000" value="0xAD00000E"/>
+            </keys_and_values>
+        </devicepp>
+       
+        <devicepp id="PAL_DEVICE_IN_BLUETOOTH_A2DP">
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" >
+                
+                <graph_kv key="0xAD000000" value="0xAD000007"/>
+            </keys_and_values>
+        </devicepp>
+       
+        <devicepp id="PAL_DEVICE_IN_ULTRASOUND_MIC">
+            <keys_and_values>
+                
+                <graph_kv key="0xAD000000" value="0xAD000011"/>
+            </keys_and_values>
+        </devicepp>
+       
+        <devicepp id="PAL_DEVICE_OUT_ULTRASOUND">
+            <keys_and_values>
+                
+                <graph_kv key="0xAC000000" value="0xAC000006"/>
+            </keys_and_values>
+        </devicepp>
+    </devicepps>
+</graph_key_value_pair_info>
