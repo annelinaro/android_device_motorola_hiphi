@@ -61,3 +61,5 @@ TARGET_COMMON_QTI_COMPONENTS += \
     vibrator \
     wfd \
     wlan
+
+PRODUCT_ENFORCE_RRO_TARGETS := *
