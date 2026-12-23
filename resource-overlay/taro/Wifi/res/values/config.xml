@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    
+    <bool name="config_wifi_fast_bss_transition_enabled">true</bool>
+
+    
+    <bool name="config_wifi_softap_acs_supported">true</bool>
+
+    
+    <integer name="config_wifiHardwareSoftapMaxClientCount">10</integer>
+
+    
+    <bool name="config_wifiSoftapIeee80211axSupported">true</bool>
+
+    
+    <bool name="config_wifiSoftapHeSuBeamformerSupported">true</bool>
+
+    
+    <bool name="config_wifiSoftapHeSuBeamformeeSupported">true</bool>
+
+    
+    <bool name="config_wifiSoftapHeMuBeamformerSupported">true</bool>
+
+    
+    <bool name="config_wifiSoftapHeTwtSupported">true</bool>
+
+    
+    <bool name="config_wifiSoftap6ghzSupported">true</bool>
+
+    
+    <bool name="config_wifiBridgedSoftApSupported">true</bool>
+
+    
+    <bool name="config_wifiStaWithBridgedSoftApConcurrencySupported">true</bool>
+
+    
+    <string name="config_wifi_tcp_buffers" translatable="false">524288,1048576,2097152,524288,1048576,4194304</string>
+
+    
+    <bool name="config_wifiSaeUpgradeOffloadEnabled">true</bool>
+
+    
+    <bool name="config_wifiMultiStaNetworkSwitchingMakeBeforeBreakEnabled">true</bool>
+
+    
+    <bool name="config_wifiMultiStaLocalOnlyConcurrencyEnabled">true</bool>
+
+    
+    <bool name="config_wifiMultiStaRestrictedConcurrencyEnabled">true</bool>
+
+    
+    <bool name="config_wifiSupportChannelOnDataPath">true</bool>
+
+    
+    <bool name="config_wifiSaeH2eSupported">true</bool>
+
+    
+    <bool name="config_wifiDriverSupportedNl80211RegChangedEvent">true</bool>
+
+    
+    <bool name="config_wifiDisableFirmwareRoamingInIdleMode">true</bool>
+</resources>
