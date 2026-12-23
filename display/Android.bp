@@ -45,3 +45,9 @@ cc_library_shared {
     vendor: true,
     srcs: ["displaydebug.cpp"],
 }
+
+cc_library_shared {
+    name: "libsdedrm",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
