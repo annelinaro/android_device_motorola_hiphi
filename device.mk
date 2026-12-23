@@ -441,3 +441,6 @@ PRODUCT_PACKAGES += \
     hardware.sku.XT2201-3.prop \
     hardware.sku.XT2201-4.prop \
     hardware.sku.XT2201-6.prop
+
+PRODUCT_PACKAGES += \
+    HiphiParts
