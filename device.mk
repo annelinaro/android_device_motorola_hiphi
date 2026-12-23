@@ -11,3 +11,5 @@ PRODUCT_PACKAGES += \
     vendor_fsg_mountpoint \
     vendor_super_fsg_mountpoint \
     vendor_super_modem_mountpoint
+
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
