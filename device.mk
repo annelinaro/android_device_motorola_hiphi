@@ -446,3 +446,17 @@ PRODUCT_PACKAGES += \
     HiphiParts
 
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
+
+DEVICE_MANIFEST_FILE += \
+    device/motorola/hiphi/vintf/manifest.xml
+ODM_MANIFEST_SKUS += dn dnp n np
+ODM_MANIFEST_DN_FILES := \
+    device/motorola/hiphi/vintf/manifest_dn.xml
+ODM_MANIFEST_DNP_FILES := \
+    device/motorola/hiphi/vintf/manifest_dnp.xml
+ODM_MANIFEST_N_FILES := \
+    device/motorola/hiphi/vintf/manifest_n.xml \
+    device/motorola/hiphi/vintf/manifest_ss.xml
+ODM_MANIFEST_NP_FILES := \
+    device/motorola/hiphi/vintf/manifest_np.xml \
+    device/motorola/hiphi/vintf/manifest_ss.xml
