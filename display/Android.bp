@@ -9,3 +9,15 @@ cc_library_shared {
     vendor: true,
     srcs: ["displaydebug.cpp"],
 }
+
+cc_library_shared {
+    name: "libqservice",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
+
+cc_library_shared {
+    name: "libsdmutils",
+    vendor: true,
+    srcs: ["displaydebug.cpp"],
+}
