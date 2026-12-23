@@ -43,3 +43,5 @@ TARGET_BOARD_PLATFORM := taro
 
 BOARD_ROOT_EXTRA_SYMLINKS := \
     /vendor/fsg:/fsg
+
+AB_OTA_UPDATER := true
