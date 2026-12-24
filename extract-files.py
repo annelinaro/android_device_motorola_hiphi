@@ -22,12 +22,24 @@ from extract_utils.utils import (
 )
 
 namespace_imports = [
-    'vendor/motorola/sm8475-common',
+    'device/motorola/hiphi',
     'hardware/motorola',
+    'hardware/qcom/wlan/qcwcn',
     'vendor/qcom/common/vendor/adreno/s',
+    'vendor/qcom/common/vendor/alarm',
+    'vendor/qcom/common/vendor/display/5.10',
+    'vendor/qcom/common/vendor/display',
     'vendor/qcom/common/vendor/dsprpcd',
+    'vendor/qcom/common/vendor/gps-legacy',
+    'vendor/qcom/common/vendor/keymaster',
     'vendor/qcom/common/vendor/media/5.10',
+    'vendor/qcom/common/vendor/perf',
     'vendor/qcom/common/vendor/qseecomd',
+    'vendor/qcom/common/system/audio',
+    'vendor/qcom/common/system/display',
+    'vendor/qcom/common/system/gps',
+    'vendor/qcom/common/system/perf',
+    'vendor/qcom/common/system/telephony',
 ]
 
 def blob_fixup_graphic_buffer_size(
