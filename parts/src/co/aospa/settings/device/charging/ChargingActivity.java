@@ -13,17 +13,20 @@ public class ChargingActivity extends Activity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_charging);
         setFinishOnTouchOutside(true);
-        int last = ChargingControl.lastChoice(this);
+        String last = ChargingControl.lastMode(this);
         View fast = findViewById(R.id.charging_fast);
         View optimized = findViewById(R.id.charging_optimized);
-        fast.setSelected(last == ChargingControl.POWER_FAST_MW);
-        optimized.setSelected(last == ChargingControl.POWER_OPTIMIZED_MW);
-        fast.setOnClickListener(v -> select(ChargingControl.POWER_FAST_MW));
-        optimized.setOnClickListener(v -> select(ChargingControl.POWER_OPTIMIZED_MW));
+        View extreme = findViewById(R.id.charging_extreme);
+        fast.setSelected(ChargingControl.MODE_FAST.equals(last));
+        optimized.setSelected(ChargingControl.MODE_OPTIMIZED.equals(last));
+        extreme.setSelected(ChargingControl.MODE_EXTREME.equals(last));
+        fast.setOnClickListener(v -> select(ChargingControl.MODE_FAST));
+        optimized.setOnClickListener(v -> select(ChargingControl.MODE_OPTIMIZED));
+        extreme.setOnClickListener(v -> select(ChargingControl.MODE_EXTREME));
     }
 
-    private void select(int powerMw) {
-        boolean ok = ChargingControl.apply(this, powerMw);
+    private void select(String mode) {
+        boolean ok = ChargingControl.apply(this, mode);
         Toast.makeText(this,
                 ok ? R.string.charging_applied : R.string.charging_failed,
                 Toast.LENGTH_SHORT).show();

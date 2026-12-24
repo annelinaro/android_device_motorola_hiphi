@@ -76,4 +76,32 @@
             android:textAppearance="@android:style/TextAppearance.Material.Body2"
             android:textColor="?android:attr/colorOnSecondaryContainer" />
     </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/charging_extreme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_charging_option"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/charging_extreme_title"
+            android:textAppearance="@android:style/TextAppearance.Material.Title"
+            android:textColor="?android:attr/colorOnErrorContainer" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/charging_extreme_summary"
+            android:textAppearance="@android:style/TextAppearance.Material.Body2"
+            android:textColor="?android:attr/colorOnErrorContainer" />
+    </LinearLayout>
 </LinearLayout>

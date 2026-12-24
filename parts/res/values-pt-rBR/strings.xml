@@ -177,6 +177,8 @@
     <string name="charging_fast_summary">Até 68 W, o máximo deste carregador e do aparelho</string>
     <string name="charging_optimized_title">Carregamento Otimizado</string>
     <string name="charging_optimized_summary">Cerca de 30 W, mais gentil com a bateria</string>
+    <string name="charging_extreme_title">Carregamento Extremo</string>
+    <string name="charging_extreme_summary">68 W sem restrição de carregamento, reduzido automaticamente acima de 60 °C na bateria</string>
     <string name="charging_applied">Modo de carregamento aplicado</string>
     <string name="charging_failed">Não foi possível aplicar o modo de carregamento</string>
 </resources>

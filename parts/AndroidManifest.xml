@@ -96,6 +96,10 @@
             android:launchMode="singleTop"
             android:theme="@style/Theme.Parts.Charging" />
 
+        <service
+            android:name=".charging.ChargingMonitorService"
+            android:exported="false" />
+
         <receiver
             android:name=".charging.ChargingReceiver"
             android:exported="true">

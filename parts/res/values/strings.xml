@@ -86,6 +86,8 @@
     <string name="charging_fast_summary">Up to 68 W, the fastest this charger and phone support</string>
     <string name="charging_optimized_title">Optimized charging</string>
     <string name="charging_optimized_summary">Around 30 W, gentler on the battery</string>
+    <string name="charging_extreme_title">Extreme charging</string>
+    <string name="charging_extreme_summary">68 W with no charging restriction, reduced automatically above 60 °C battery temperature</string>
     <string name="charging_applied">Charging mode applied</string>
     <string name="charging_failed">Could not apply charging mode</string>
 </resources>
