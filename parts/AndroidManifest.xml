@@ -88,5 +88,21 @@
             </intent-filter>
         </activity>
 
+
+        <activity
+            android:name=".charging.ChargingActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.Parts.Charging" />
+
+        <receiver
+            android:name=".charging.ChargingReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+            </intent-filter>
+        </receiver>
+
     </application>
 </manifest>

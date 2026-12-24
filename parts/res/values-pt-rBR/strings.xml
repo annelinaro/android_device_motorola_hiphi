@@ -171,4 +171,12 @@
     <string name="thermal_search_hint_short">Pesquisar\u2026</string>
     <string name="thermal_profile_footer">O perfil selecionado é aplicado automaticamente enquanto o app está em uso.</string>
 
+    <string name="charging_title">Carregamento</string>
+    <string name="charging_summary">Escolha a velocidade de carregamento</string>
+    <string name="charging_fast_title">Carregamento Rápido</string>
+    <string name="charging_fast_summary">Até 68 W, o máximo deste carregador e do aparelho</string>
+    <string name="charging_optimized_title">Carregamento Otimizado</string>
+    <string name="charging_optimized_summary">Cerca de 30 W, mais gentil com a bateria</string>
+    <string name="charging_applied">Modo de carregamento aplicado</string>
+    <string name="charging_failed">Não foi possível aplicar o modo de carregamento</string>
 </resources>

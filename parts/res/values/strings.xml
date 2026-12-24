@@ -80,4 +80,12 @@
     <string name="game_bar_auto_enable_summary">If turned on, selected apps will auto-enable GameBar even if the main switch is off</string>
     <string name="game_bar_per_app_config_title">Configure Apps</string>
     <string name="game_bar_per_app_config_summary">Choose which apps will auto-enable GameBar</string>
+    <string name="charging_title">Charging</string>
+    <string name="charging_summary">Choose how fast your phone charges</string>
+    <string name="charging_fast_title">Fast charging</string>
+    <string name="charging_fast_summary">Up to 68 W, the fastest this charger and phone support</string>
+    <string name="charging_optimized_title">Optimized charging</string>
+    <string name="charging_optimized_summary">Around 30 W, gentler on the battery</string>
+    <string name="charging_applied">Charging mode applied</string>
+    <string name="charging_failed">Could not apply charging mode</string>
 </resources>
