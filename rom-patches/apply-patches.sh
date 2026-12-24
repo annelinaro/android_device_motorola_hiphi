@@ -175,7 +175,6 @@ apply_one "external/XMP-Toolkit-SDK"                   "xmp-toolkit-vendor-varia
 apply_one "system/vold"                                "system-vold-algorithm-header.patch"
 apply_one "hardware/qcom/display"                      "qcom-display-config-mutex-header.patch"
 apply_one "vendor/qcom/opensource/data-ipa-cfg-mgr-legacy" "qcom-ipacm-vector-header.patch"
-apply_one "build/soong"                                "soong-build-gogc.patch"
 apply_one "hardware/qcom/bootctrl"                     "qcom-bootctrl-split-lun-slots.patch"
 apply_one "packages/apps/ParanoidSettings"             "paranoid-settings-per-app-refresh-rate.patch"
 apply_one "frameworks/base"                            "frameworks-base-phonewindowmanager-keyevent-cast.patch"
