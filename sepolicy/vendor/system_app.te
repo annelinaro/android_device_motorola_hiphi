@@ -1,2 +1,3 @@
 set_prop(system_app, vendor_media_vpp_prop)
 typeattribute system_app system_writes_vendor_properties_violators;
+allow system_app vendor_sysfs_mmi_charger:file { getattr open read write };
