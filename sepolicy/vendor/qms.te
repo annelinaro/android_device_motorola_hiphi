@@ -1,1 +1,3 @@
 allow vendor_qms vendor_qms_vndservice:service_manager { add find };
+
+type vendor_qms_vndservice, vndservice_manager_type;
