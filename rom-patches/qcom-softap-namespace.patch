@@ -1,0 +1,8 @@
+diff --git a/Android.bp b/Android.bp
+new file mode 100644
+index 0000000..9515b25
+--- /dev/null
++++ b/Android.bp
+@@ -0,0 +1,2 @@
++soong_namespace {
++}
