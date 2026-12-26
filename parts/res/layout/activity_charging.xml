@@ -11,7 +11,7 @@
         android:layout_height="wrap_content"
         android:text="@string/charging_title"
         android:textAppearance="@android:style/TextAppearance.Material.Headline"
-        android:textColor="?android:attr/colorOnSurface" />
+        android:textColor="?attr/colorOnSurface" />
 
     <TextView
         android:layout_width="wrap_content"
@@ -19,7 +19,7 @@
         android:layout_marginTop="8dp"
         android:text="@string/charging_summary"
         android:textAppearance="@android:style/TextAppearance.Material.Body1"
-        android:textColor="?android:attr/colorOnSurfaceVariant" />
+        android:textColor="?attr/colorOnSurfaceVariant" />
 
     <LinearLayout
         android:id="@+id/charging_fast"
@@ -38,7 +38,7 @@
             android:layout_height="wrap_content"
             android:text="@string/charging_fast_title"
             android:textAppearance="@android:style/TextAppearance.Material.Title"
-            android:textColor="?android:attr/colorOnPrimaryContainer" />
+            android:textColor="?attr/colorOnPrimaryContainer" />
 
         <TextView
             android:layout_width="wrap_content"
@@ -46,7 +46,7 @@
             android:layout_marginTop="4dp"
             android:text="@string/charging_fast_summary"
             android:textAppearance="@android:style/TextAppearance.Material.Body2"
-            android:textColor="?android:attr/colorOnPrimaryContainer" />
+            android:textColor="?attr/colorOnPrimaryContainer" />
     </LinearLayout>
 
     <LinearLayout
@@ -66,7 +66,7 @@
             android:layout_height="wrap_content"
             android:text="@string/charging_optimized_title"
             android:textAppearance="@android:style/TextAppearance.Material.Title"
-            android:textColor="?android:attr/colorOnSecondaryContainer" />
+            android:textColor="?attr/colorOnSecondaryContainer" />
 
         <TextView
             android:layout_width="wrap_content"
@@ -74,7 +74,7 @@
             android:layout_marginTop="4dp"
             android:text="@string/charging_optimized_summary"
             android:textAppearance="@android:style/TextAppearance.Material.Body2"
-            android:textColor="?android:attr/colorOnSecondaryContainer" />
+            android:textColor="?attr/colorOnSecondaryContainer" />
     </LinearLayout>
 
     <LinearLayout
@@ -94,7 +94,7 @@
             android:layout_height="wrap_content"
             android:text="@string/charging_extreme_title"
             android:textAppearance="@android:style/TextAppearance.Material.Title"
-            android:textColor="?android:attr/colorOnErrorContainer" />
+            android:textColor="?attr/colorOnErrorContainer" />
 
         <TextView
             android:layout_width="wrap_content"
@@ -102,6 +102,6 @@
             android:layout_marginTop="4dp"
             android:text="@string/charging_extreme_summary"
             android:textAppearance="@android:style/TextAppearance.Material.Body2"
-            android:textColor="?android:attr/colorOnErrorContainer" />
+            android:textColor="?attr/colorOnErrorContainer" />
     </LinearLayout>
 </LinearLayout>
