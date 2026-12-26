@@ -3,16 +3,16 @@
     <item android:state_selected="true">
         <shape android:shape="rectangle">
             <corners android:radius="28dp" />
-            <solid android:color="?android:attr/colorPrimaryContainer" />
+            <solid android:color="?attr/colorPrimaryContainer" />
             <stroke
                 android:width="2dp"
-                android:color="?android:attr/colorPrimary" />
+                android:color="?attr/colorPrimary" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <corners android:radius="28dp" />
-            <solid android:color="?android:attr/colorSurfaceContainerHighest" />
+            <solid android:color="?attr/colorSurfaceContainerHighest" />
         </shape>
     </item>
 </selector>
