@@ -180,6 +180,7 @@ apply_one "packages/apps/ParanoidSettings"             "paranoid-settings-per-ap
 apply_one "frameworks/base"                            "frameworks-base-phonewindowmanager-keyevent-cast.patch"
 apply_one "vendor/qcom/common"                         "qcom-common-hiphi-namespace.patch"
 apply_one "vendor/qcom/opensource/softap"              "qcom-softap-namespace.patch"
+apply_one "vendor/qcom/common"                         "qcom-gps-legacy-undefined.patch"
 
 if [ "$applied" -gt 0 ] || [ "$warned" -gt 0 ]; then
     log "done: applied=$applied skipped=$skipped warnings=$warned"
