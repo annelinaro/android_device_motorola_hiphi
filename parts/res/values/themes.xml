@@ -20,6 +20,17 @@
         <item name="colorOnBackground">@color/settingslib_materialColorOnBackground</item>
         <item name="colorError">@color/settingslib_materialColorError</item>
         <item name="colorOnError">@color/settingslib_materialColorOnError</item>
+        <item name="colorPrimaryContainer">@color/settingslib_materialColorPrimaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/settingslib_materialColorOnPrimaryContainer</item>
+        <item name="colorSecondaryContainer">@color/settingslib_materialColorSecondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/settingslib_materialColorOnSecondaryContainer</item>
+        <item name="colorErrorContainer">@color/settingslib_materialColorErrorContainer</item>
+        <item name="colorOnErrorContainer">@color/settingslib_materialColorOnErrorContainer</item>
+        <item name="colorSurfaceVariant">@color/settingslib_materialColorSurfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/settingslib_materialColorOnSurfaceVariant</item>
+        <item name="colorSurfaceContainer">@color/settingslib_materialColorSurfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/settingslib_materialColorSurfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/settingslib_materialColorSurfaceContainerHighest</item>
         <!-- AppCompat's own theme markers and widget styles (the SubSettings
              theme only sets the android: variants); AppCompat activities
              refuse to start without them. -->
