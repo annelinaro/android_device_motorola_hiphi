@@ -1,0 +1,20 @@
+From: annelinaro <annelinaro@users.noreply.github.com>
+Subject: [PATCH] qcom: Allow undefined symbols in liblocationservice
+
+---
+ vendor/gps-legacy/Android.bp | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/vendor/gps-legacy/Android.bp b/vendor/gps-legacy/Android.bp
+--- a/vendor/gps-legacy/Android.bp
++++ b/vendor/gps-legacy/Android.bp
+@@ -589,6 +589,7 @@ cc_prebuilt_library_shared {
+ cc_prebuilt_library_shared {
+     name: "liblocationservice",
+     owner: "qcom",
++    allow_undefined_symbols: true,
+     strip: {
+         none: true,
+     },
+-- 
+2.50.1
