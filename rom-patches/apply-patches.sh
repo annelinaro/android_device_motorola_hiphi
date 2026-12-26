@@ -179,6 +179,7 @@ apply_one "hardware/qcom/bootctrl"                     "qcom-bootctrl-split-lun-
 apply_one "packages/apps/ParanoidSettings"             "paranoid-settings-per-app-refresh-rate.patch"
 apply_one "frameworks/base"                            "frameworks-base-phonewindowmanager-keyevent-cast.patch"
 apply_one "vendor/qcom/common"                         "qcom-common-hiphi-namespace.patch"
+apply_one "vendor/qcom/opensource/softap"              "qcom-softap-namespace.patch"
 
 if [ "$applied" -gt 0 ] || [ "$warned" -gt 0 ]; then
     log "done: applied=$applied skipped=$skipped warnings=$warned"
