@@ -449,8 +449,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
-DEVICE_MANIFEST_FILE += \
-    device/motorola/hiphi/vintf/manifest.xml
 ODM_MANIFEST_SKUS += dn dnp n np
 ODM_MANIFEST_DN_FILES := \
     device/motorola/hiphi/vintf/manifest_dn.xml
