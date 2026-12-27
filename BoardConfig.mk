@@ -127,7 +127,7 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
 SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/public
 
-ifeq ($(TARGET_DEBUGD_CONFIG),y)
+ifeq ($(TARGET_DEBUGD_CONFIG),true)
 ifneq ($(filter eng userdebug,$(TARGET_BUILD_VARIANT)),)
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/debugd/sepolicy
 endif

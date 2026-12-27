@@ -148,7 +148,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += \
     bootctl
 
-ifeq ($(TARGET_DEBUGD_CONFIG),y)
+ifeq ($(TARGET_DEBUGD_CONFIG),true)
 PRODUCT_PACKAGES_DEBUG += \
     debugd.sh
 endif
