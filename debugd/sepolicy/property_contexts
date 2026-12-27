@@ -1,0 +1,1 @@
+sys.debugd.capture    u:object_r:debugd_capture_prop:s0 exact bool

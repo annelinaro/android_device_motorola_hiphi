@@ -1,0 +1,2 @@
+/(system_ext|system/system_ext)/bin/debugd\.sh    u:object_r:debugd_exec:s0
+/metadata/debugd-[^/]+                            u:object_r:debugd_metadata_file:s0

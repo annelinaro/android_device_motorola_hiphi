@@ -1,0 +1,35 @@
+type debugd, domain, coredomain, mlstrustedsubject;
+type debugd_exec, exec_type, system_file_type, file_type;
+type debugd_metadata_file, file_type;
+system_internal_prop(debugd_capture_prop)
+
+init_daemon_domain(debugd)
+set_prop(shell, debugd_capture_prop)
+set_prop(debugd, debugd_capture_prop)
+
+allow debugd { shell_exec toolbox_exec }:file rx_file_perms;
+allow debugd system_file:file execute_no_trans;
+
+allow debugd metadata_file:dir { getattr search open read add_name remove_name write };
+type_transition debugd metadata_file:file debugd_metadata_file;
+allow debugd debugd_metadata_file:file { create open getattr write append unlink };
+
+read_logd(debugd)
+get_prop(debugd, system_prop)
+get_prop(debugd, system_boot_reason_prop)
+
+r_dir_file(debugd, domain)
+allow debugd domain:process getattr;
+allow debugd { proc_stat proc_meminfo proc_uptime }:file r_file_perms;
+
+binder_use(debugd)
+allow debugd servicemanager:service_manager list;
+allow debugd { activity_service package_service window_service }:service_manager find;
+allow debugd system_server:binder call;
+
+allow debugd system_data_root_file:dir search;
+allow debugd tombstone_data_file:dir r_dir_perms;
+allow debugd tombstone_data_file:file r_file_perms;
+
+allow debugd self:global_capability2_class_set syslog;
+allow debugd kernel:system syslog_read;

@@ -1,0 +1,6 @@
+sh_binary {
+    name: "debugd.sh",
+    src: "debugd.sh",
+    init_rc: ["debugd.rc"],
+    system_ext_specific: true,
+}

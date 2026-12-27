@@ -1,0 +1,15 @@
+on property:sys.boot_completed=1
+    exec_background -- /system_ext/bin/debugd.sh delay
+
+on property:sys.debugd.capture=1
+    setprop sys.debugd.capture 0
+    restart debugd
+
+service debugd /system_ext/bin/debugd.sh
+    class late_start
+    user root
+    group root system log readproc
+    capabilities SYSLOG
+    disabled
+    oneshot
+    timeout_period 90
