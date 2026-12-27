@@ -14,6 +14,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+TARGET_IS_VAB := true
+
 PRODUCT_ENABLE_UFFD_GC := true
 
 $(call soong_config_set,ufsbsg,ufsframework,bsg)
@@ -388,7 +390,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf
 
 
-TARGET_IS_VAB := true
 
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
