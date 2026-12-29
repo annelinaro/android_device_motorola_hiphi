@@ -3,14 +3,22 @@
 exec 2>/dev/null
 umask 077
 
-if [ "$1" = delay ]; then
-    sleep 45
-    setprop sys.debugd.capture 1
-    exit 0
-fi
+tag=manual
+case "$1" in
+    early)
+        sleep 30
+        tag=early
+        ;;
+    delay)
+        sleep 45
+        tag=boot
+        ;;
+    manual)
+        ;;
+esac
 
 cd /metadata || exit 0
-summary=debugd-capture.txt
+summary=debugd-$tag-capture.txt
 
 free_kb() {
     set -- $(stat -f -c '%a %S' .)
@@ -19,7 +27,7 @@ free_kb() {
 }
 
 before=$(free_kb) || exit 0
-rm -f debugd-*.txt
+rm -f debugd-$tag-*.txt
 free=$(free_kb) || free=$before
 printf 'Free space: %s KB (%s KB before rotation)\n' "$free" "$before" > "$summary"
 if [ "$free" -lt 5120 ]; then
@@ -28,7 +36,7 @@ if [ "$free" -lt 5120 ]; then
 fi
 
 capture() {
-    file=debugd-$1.txt
+    file=debugd-$tag-$1.txt
     shift
     "$@" > "$file"
     bytes=$(stat -c %s "$file") || bytes=0
