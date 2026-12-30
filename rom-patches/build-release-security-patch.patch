@@ -1,0 +1,9 @@
+diff --git a/flag_values/cp2a/RELEASE_PLATFORM_SECURITY_PATCH.textproto b/flag_values/cp2a/RELEASE_PLATFORM_SECURITY_PATCH.textproto
+--- a/flag_values/cp2a/RELEASE_PLATFORM_SECURITY_PATCH.textproto
++++ b/flag_values/cp2a/RELEASE_PLATFORM_SECURITY_PATCH.textproto
+@@ -1,4 +1,4 @@
+ name: "RELEASE_PLATFORM_SECURITY_PATCH"
+ value: {
+-  string_value: "2026-08-05"
++  string_value: "2026-12-05"
+ }

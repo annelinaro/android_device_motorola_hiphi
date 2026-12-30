@@ -181,6 +181,7 @@ apply_one "frameworks/base"                            "frameworks-base-phonewin
 apply_one "vendor/qcom/common"                         "qcom-common-hiphi-namespace.patch"
 apply_one "vendor/qcom/opensource/softap"              "qcom-softap-namespace.patch"
 apply_one "vendor/qcom/common"                         "qcom-gps-legacy-undefined.patch"
+apply_one "build/release"                              "build-release-security-patch.patch"
 
 if [ "$applied" -gt 0 ] || [ "$warned" -gt 0 ]; then
     log "done: applied=$applied skipped=$skipped warnings=$warned"
