@@ -200,6 +200,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     fstab.qcom \
     fstab.qcom.vendor_ramdisk \
+    fstab.recovery \
     fstab.qcom.zram \
     init.mmi.charge_only.rc \
     init.mmi.chipset.rc \

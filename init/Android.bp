@@ -6,6 +6,13 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "fstab.recovery",
+    src: "fstab.qcom",
+    filename: "fstab",
+    recovery: true,
+}
+
+prebuilt_etc {
     name: "fstab.qcom.zram",
     src: "fstab.qcom.zram",
     vendor: true,
