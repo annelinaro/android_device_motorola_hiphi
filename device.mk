@@ -206,6 +206,7 @@ PRODUCT_PACKAGES += \
     init.mmi.rc \
     init.qcom.rc \
     init.qcom.recovery.rc \
+    init.recovery.hiphi.rc \
     init.target.rc \
     ueventd.qcom.rc \
     init.class_main.sh \

@@ -5,3 +5,10 @@ prebuilt_etc {
     sub_dir: "init",
     recovery: true,
 }
+
+prebuilt_etc {
+    name: "init.recovery.hiphi.rc",
+    src: "init.recovery.hiphi.rc",
+    sub_dir: "init",
+    recovery: true,
+}
