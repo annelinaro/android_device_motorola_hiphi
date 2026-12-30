@@ -7,6 +7,7 @@ on post-fs
 
 on post-fs-data
     exec_background -- /system_ext/bin/debugd.sh early
+    exec_background -- /system_ext/bin/debugd.sh late
 
 on property:sys.boot_completed=1
     exec_background -- /system_ext/bin/debugd.sh delay

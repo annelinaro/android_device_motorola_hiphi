@@ -10,8 +10,8 @@ stream() {
     cd /metadata || exit 0
     rm -f debugad-stream-*.txt
     printf 'stream start %s\n' "$(cat /proc/uptime)" > debugad-stream-capture.txt
-    dmesg -w > debugad-stream-dmesg.txt &
-    logcat -b all -v threadtime -r 1024 -n 2 -f debugad-stream-logcat.txt &
+    dmesg -w | head -c 524288 > debugad-stream-dmesg.txt &
+    logcat -b all -v threadtime | grep -v -e adsprpcd -e sscrpcd | head -c 2097152 > debugad-stream-logcat.txt &
     while true; do
         sleep 30
         printf 'alive %s\n' "$(cat /proc/uptime)" >> debugad-stream-capture.txt
@@ -36,6 +36,10 @@ case "$1" in
     delay)
         sleep 45
         tag=boot
+        ;;
+    late)
+        sleep 60
+        tag=late
         ;;
     manual)
         ;;
@@ -86,7 +90,7 @@ tombstones() {
 }
 
 logcat_dump() {
-    timeout 15 logcat -d "$@" | grep -v -e adsprpcd -e sscrpcd | tail -c 524288
+    timeout 15 logcat -d "$@" | grep -v -e adsprpcd -e sscrpcd | tail -c 262144
 }
 
 capture dmesg timeout 5 dmesg
