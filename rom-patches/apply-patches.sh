@@ -182,6 +182,7 @@ apply_one "vendor/qcom/common"                         "qcom-common-hiphi-namesp
 apply_one "vendor/qcom/opensource/softap"              "qcom-softap-namespace.patch"
 apply_one "vendor/qcom/common"                         "qcom-gps-legacy-undefined.patch"
 apply_one "build/release"                              "build-release-security-patch.patch"
+apply_one "build/make"                                 "build-make-boot-os-patch-level.patch"
 
 if [ "$applied" -gt 0 ] || [ "$warned" -gt 0 ]; then
     log "done: applied=$applied skipped=$skipped warnings=$warned"

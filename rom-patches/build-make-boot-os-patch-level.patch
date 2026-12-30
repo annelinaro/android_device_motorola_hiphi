@@ -1,0 +1,12 @@
+diff --git a/core/Makefile b/core/Makefile
+--- a/core/Makefile
++++ b/core/Makefile
+@@ -1265,7 +1265,7 @@ INTERNAL_PREBUILT_BOOTIMAGE :=
+ # handle that case and continue to pass the OS-version/patch-level values into the init_boot.img.
+ INTERNAL_MKBOOTIMG_VERSION_ARGS := \
+   --os_version $(PLATFORM_VERSION_LAST_STABLE) \
+-  --os_patch_level $(PLATFORM_SECURITY_PATCH)
++  --os_patch_level $(if $(BOARD_BOOT_OS_PATCH_LEVEL),$(BOARD_BOOT_OS_PATCH_LEVEL),$(PLATFORM_SECURITY_PATCH))
+ 
+ my_installed_prebuilt_gki_apex := $(strip $(foreach package,$(PRODUCT_PACKAGES),$(if $(ALL_MODULES.$(package).EXTRACTED_BOOT_IMAGE),$(package))))
+ ifdef my_installed_prebuilt_gki_apex
