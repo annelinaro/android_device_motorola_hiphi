@@ -148,6 +148,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += \
     bootctl
 
+PRODUCT_PACKAGES += \
+    fastbootd
+
 ifeq ($(TARGET_DEBUGD_CONFIG),true)
 PRODUCT_PACKAGES_DEBUG += \
     debugd.sh
