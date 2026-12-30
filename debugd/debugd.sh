@@ -11,7 +11,7 @@ stream() {
     rm -f debugad-stream-*.txt
     printf 'stream start %s\n' "$(cat /proc/uptime)" > debugad-stream-capture.txt
     dmesg -w > debugad-stream-dmesg.txt &
-    logcat -b all -v threadtime -r 8192 -n 4 -f debugad-stream-logcat.txt &
+    logcat -b all -v threadtime -r 1024 -n 2 -f debugad-stream-logcat.txt &
     while true; do
         sleep 30
         printf 'alive %s\n' "$(cat /proc/uptime)" >> debugad-stream-capture.txt
@@ -60,8 +60,8 @@ rm -f debugad-$tag-*.txt
 free=$(free_kb) || free=$before
 printf 'Free space: %s KB (%s KB before rotation)\n' "$free" "$before" > "$summary"
 printf 'Uptime: %s\n' "$(cat /proc/uptime)" >> "$summary"
-if [ "$free" -lt 5120 ]; then
-    echo "Skipping capture: less than 5120 KB free on /metadata" >> "$summary"
+if [ "$free" -lt 2048 ]; then
+    echo "Skipping capture: less than 2048 KB free on /metadata" >> "$summary"
     exit 0
 fi
 
@@ -86,7 +86,7 @@ tombstones() {
 }
 
 logcat_dump() {
-    timeout 15 logcat -d "$@" | tail -c 2097152
+    timeout 15 logcat -d "$@" | grep -v -e adsprpcd -e sscrpcd | tail -c 524288
 }
 
 capture dmesg timeout 5 dmesg
