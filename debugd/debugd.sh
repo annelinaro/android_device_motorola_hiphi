@@ -8,14 +8,14 @@ stream() {
         sleep 1
     done
     cd /metadata || exit 0
-    rm -f debugd-stream-*.txt
-    printf 'stream start %s\n' "$(cat /proc/uptime)" > debugd-stream-capture.txt
-    dmesg -w > debugd-stream-dmesg.txt &
-    logcat -b all -v threadtime -r 8192 -n 4 -f debugd-stream-logcat.txt &
+    rm -f debugad-stream-*.txt
+    printf 'stream start %s\n' "$(cat /proc/uptime)" > debugad-stream-capture.txt
+    dmesg -w > debugad-stream-dmesg.txt &
+    logcat -b all -v threadtime -r 8192 -n 4 -f debugad-stream-logcat.txt &
     while true; do
         sleep 30
-        printf 'alive %s\n' "$(cat /proc/uptime)" >> debugd-stream-capture.txt
-        dmesg > debugd-stream-dmesg-snapshot.txt
+        printf 'alive %s\n' "$(cat /proc/uptime)" >> debugad-stream-capture.txt
+        dmesg > debugad-stream-dmesg-snapshot.txt
     done
 }
 
@@ -47,7 +47,7 @@ while [ ! -w /metadata ] && [ "$tries" -lt 30 ]; do
     tries=$((tries + 1))
 done
 cd /metadata || exit 0
-summary=debugd-$tag-capture.txt
+summary=debugad-$tag-capture.txt
 
 free_kb() {
     set -- $(stat -f -c '%a %S' .)
@@ -56,7 +56,7 @@ free_kb() {
 }
 
 before=$(free_kb) || exit 0
-rm -f debugd-$tag-*.txt
+rm -f debugad-$tag-*.txt
 free=$(free_kb) || free=$before
 printf 'Free space: %s KB (%s KB before rotation)\n' "$free" "$before" > "$summary"
 printf 'Uptime: %s\n' "$(cat /proc/uptime)" >> "$summary"
@@ -66,7 +66,7 @@ if [ "$free" -lt 5120 ]; then
 fi
 
 capture() {
-    file=debugd-$tag-$1.txt
+    file=debugad-$tag-$1.txt
     shift
     "$@" > "$file"
     bytes=$(stat -c %s "$file") || bytes=0
