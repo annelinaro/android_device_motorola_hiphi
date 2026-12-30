@@ -21,3 +21,5 @@ persist.vendor.sensors.mot_tap=true
 ro.vendor.sensors.glance_approach=false
 ro.vendor.sensors.mot_ltv=true
 ro.vendor.sensors.prox_for_call=false
+
+ro.hardware.egl=adreno
