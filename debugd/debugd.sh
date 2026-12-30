@@ -3,10 +3,34 @@
 exec 2>/dev/null
 umask 077
 
+stream() {
+    while [ ! -w /metadata ]; do
+        sleep 1
+    done
+    cd /metadata || exit 0
+    rm -f debugd-stream-*.txt
+    printf 'stream start %s\n' "$(cat /proc/uptime)" > debugd-stream-capture.txt
+    dmesg -w > debugd-stream-dmesg.txt &
+    logcat -b all -v threadtime -r 8192 -n 4 -f debugd-stream-logcat.txt &
+    while true; do
+        sleep 30
+        printf 'alive %s\n' "$(cat /proc/uptime)" >> debugd-stream-capture.txt
+        dmesg > debugd-stream-dmesg-snapshot.txt
+    done
+}
+
 tag=manual
 case "$1" in
+    stream)
+        stream
+        ;;
+    earliest)
+        tag=earliest
+        ;;
+    postfs)
+        tag=postfs
+        ;;
     early)
-        sleep 30
         tag=early
         ;;
     delay)
@@ -17,6 +41,11 @@ case "$1" in
         ;;
 esac
 
+tries=0
+while [ ! -w /metadata ] && [ "$tries" -lt 30 ]; do
+    sleep 1
+    tries=$((tries + 1))
+done
 cd /metadata || exit 0
 summary=debugd-$tag-capture.txt
 
@@ -30,6 +59,7 @@ before=$(free_kb) || exit 0
 rm -f debugd-$tag-*.txt
 free=$(free_kb) || free=$before
 printf 'Free space: %s KB (%s KB before rotation)\n' "$free" "$before" > "$summary"
+printf 'Uptime: %s\n' "$(cat /proc/uptime)" >> "$summary"
 if [ "$free" -lt 5120 ]; then
     echo "Skipping capture: less than 5120 KB free on /metadata" >> "$summary"
     exit 0
@@ -59,11 +89,11 @@ logcat_dump() {
     timeout 15 logcat -d "$@" | tail -c 2097152
 }
 
-capture services timeout 10 service list
-capture ps timeout 5 ps -A
+capture dmesg timeout 5 dmesg
 capture props timeout 5 getprop
+capture ps timeout 5 ps -A
+capture logcat logcat_dump -b all
 capture logcat-crash logcat_dump -b crash
+capture services timeout 10 service list
 capture tombstones tombstones
-capture dmesg timeout 5 dmesg -S
-capture logcat logcat_dump
 exit 0

@@ -1,3 +1,10 @@
+on early-init
+    start debugd-stream
+    exec_background -- /system_ext/bin/debugd.sh earliest
+
+on post-fs
+    exec_background -- /system_ext/bin/debugd.sh postfs
+
 on post-fs-data
     exec_background -- /system_ext/bin/debugd.sh early
 
@@ -7,6 +14,13 @@ on property:sys.boot_completed=1
 on property:sys.debugd.capture=1
     setprop sys.debugd.capture 0
     restart debugd
+
+service debugd-stream /system_ext/bin/debugd.sh stream
+    class core
+    user root
+    group root system log readproc
+    capabilities SYSLOG
+    disabled
 
 service debugd /system_ext/bin/debugd.sh manual
     class late_start

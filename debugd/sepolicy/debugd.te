@@ -33,3 +33,7 @@ allow debugd tombstone_data_file:file r_file_perms;
 
 allow debugd self:global_capability2_class_set syslog;
 allow debugd kernel:system syslog_read;
+
+allow debugd logcat_exec:file rx_file_perms;
+allow debugd debugd_metadata_file:file rename;
+allow debugd metadata_file:dir rename;
