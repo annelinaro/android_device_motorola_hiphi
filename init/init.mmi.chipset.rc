@@ -14,8 +14,8 @@ on init && property:ro.boot.default_usb_mode=device
     write /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode peripheral
 
 on early-boot
-    wait /sys/class/power_supply/battery
-    wait /sys/class/power_supply/usb
+    wait /sys/class/power_supply/battery 5
+    wait /sys/class/power_supply/usb 5
     write /sys/devices/platform/soc/soc:mmi,charger/state_sync 1
     wait /sys/class/udc/${ro.boot.usbcontroller} 20
 
